@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Independent mathematical and experimental research notes for TIME.">
+  <title>TIME Research</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { margin: 0; font: 1.06rem/1.65 system-ui, sans-serif; }
+    main { margin: 4rem auto; max-width: 44rem; padding: 0 1.4rem; }
+    h1, h2, h3 { line-height: 1.2; }
+    h1 { font-size: clamp(2.4rem, 8vw, 4.25rem); margin-bottom: .3em; }
+    section { border-top: 1px solid currentColor; margin-top: 2rem; padding-top: .7rem; }
+    a { text-underline-offset: .2em; }
+    nav { display: flex; gap: .65rem 1.25rem; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>TIME Research</h1>
+      <p>Independent research notes on message detection and the physics of time.</p>
+      <nav aria-label="Research records">
+        <a href="https://github.com/tcarrw/time/blob/main/RESEARCH_ROADMAP.md">Roadmap</a>
+        <a href="https://github.com/tcarrw/time/blob/main/research/REPOSITORY_MAP.md">Repository map</a>
+        <a href="https://time.plnt.earth/">Original TIME site</a>
+      </nav>
+    </header>
+    <section aria-labelledby="findings">
+      <h2 id="findings">Initial findings</h2>
+      <p><time datetime="2026-12-08">December 8, 2026</time></p>
+      <h3>Message order can carry a payload</h3>
+      <p>Encoding a bit as 01 or 10 keeps the one-symbol counts identical for every possible payload of a given length. An aligned decoder recovered 100% of the bits in a synthetic test. After shuffling, it recovered 50.16% with the same counts.</p>
+      <h3>Single-frequency clock readouts repeat</h3>
+      <p>A Ramsey clock measures a phase set by the transition energy gap and elapsed proper time. The outcome probabilities repeat each cycle. A calibrated reference or additional measurement is needed to distinguish elapsed times separated by whole cycles.</p>
+      <p><a href="https://github.com/tcarrw/time/blob/main/research/2026-12-08-foundations.md">Derivations, experiment, and literature</a></p>
+    </section>
+    <section aria-labelledby="next">
+      <h2 id="next">Next experiments</h2>
+      <ul>
+        <li>Test blind beacon acquisition and decoding against correlated null models.</li>
+        <li>Reproduce the published trapped-ion proper-time predictions with quantum motion.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
