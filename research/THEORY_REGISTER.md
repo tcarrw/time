@@ -15,5 +15,19 @@
 | Invalidated claim | Nonpositive integrated proper time as a criterion for a closed timelike curve. | A future-directed timelike loop still accumulates positive Lorentzian proper time. |
 | Creative or symbolic inspiration | T9 authored unlocks, media, tones and directory, and linkage or motif patterns across the creative sites. | Useful as creative context. They have no independent evidentiary or foundational physics role. |
 
+## Additions from the independent continuation
+
+| Classification | Result | Bound on the interpretation |
+| --- | --- | --- |
+| Established mathematical methods, specified classical model | The entropy and adiabatic equations are finite-time regular at H = 0. For a fixed entropy harmonic, asymptotic frozen response mixes the subleading input for small positive scalar backreaction, with discrete zeros at other background parameters. | Full Cauchy invertibility does not imply injectivity on frozen, causal-patch or metric-only data. The background and general mode techniques have prior art. |
+| Exact classical model result | In the rolling two-scalar compact slice, pure entropy data are tangent to exact constraints iff their Killing charges vanish. Compensated localized data provide an explicit admissible case. | The general elliptic correction can be global. Neither a physical source nor stability of the full inhomogeneous future follows. |
+| Exact Lorentzian benchmark with conditional matter model | A gravitating vacuum wall permits a localized retarded response for a conformally coupled spectator with a transparent interface. The response persists for sufficiently weak interface terms over a finite interval. | Coupling is part of the claim. Reflecting independent fields on the same geometry give zero cross-transfer. The Lorentzian benchmark supplies no nucleation-state map. |
+| Established quantum structure, explicit operational bound | With equal unconditional marginals, flag distinguishability multiplies output trace-distance in the specified conditional-product carrier model. An unread finite relational clock leaves the unconditional system state invariant under local operations. | An accessible flag and admissible parent effects must be justified. Factorization and clock models cannot be assumed for an arbitrary gravitational theory. |
+| Open or speculative | Pre-nucleation control, physically realized topology change, and receiver-accessible quantum-gravity observables linking independent regions. | Instanton rates, superselection correlations and formal reversibility do not determine these operations. |
+
+[Transfer and constraints](2026-12-08-mission-003-transfer.md) ·
+[Competing mechanisms](2026-12-08-mission-003-mechanisms.md) ·
+[Independent review](2026-12-08-mission-003-review.md)
+
 Sources and conditions are in the [Mission 003 derivations](2026-12-08-mission-003.md)
 and [repository audit](2026-12-08-mission-003-source-audit.md).

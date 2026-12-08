@@ -31,15 +31,31 @@ seam preserves canonical data. Local quantum postselection can
 distinguish accepted states without changing the unconditional
 daughter marginal. These results constrain possible mechanisms.
 
+## Mission 003 · Independent derivation and review
+
+- [Inhomogeneous bounce transfer and exact constraints](research/2026-12-08-mission-003-transfer.md)
+- [Vacuum-wall, quantum-flag and relational-time models](research/2026-12-08-mission-003-mechanisms.md)
+- [Independent critiques, prior art and repository claims](research/2026-12-08-mission-003-review.md)
+
+Regular scalar and adiabatic transfer through H = 0 is established
+for the stated linear model. Compact-slice Killing charges give a
+necessary and sufficient condition for the specified pure-entropy
+tangent to exact initial data. A frozen boundary measurement,
+a finite receiver and the full Cauchy pair have different
+distinguishability. The Lorentzian wall yields a nonzero test-field
+response to a localized exterior source with an explicit coupling.
+The formation-state map and quantum-gravitational readout remain open.
+
 ## Active questions and next decisions
 Research is theoretical. Experimental work requires explicit authorization.
 
-| Priority | Question | Next calculation or experiment | Decision criterion |
+| Priority | Question | Next theoretical calculation | Decision criterion |
 | --- | --- | --- | --- |
-| 1 | Does a relational imprint survive a smooth closed bounce beyond homogeneity? | Derive regular gauge-invariant scalar harmonics through H = 0. Compare localized parent data with observations accessible in the expanding region. | Establish nonzero retarded response and identify whether nonlinear stability is still an open premise. |
-| 2 | Can a vacuum bubble or quantum formation event convey a controllable bit? | Compute signed wall perturbation matching for an explicit bubble. For a quantum instrument, model the physical accessibility of the acceptance flag. | Separate daughter conditioning from an operational transfer between accessible systems. |
-| 3a | Can an unknown receiver acquire and verify a coded temporal signal? | Compare Lighthouse beacon acquisition and Boiled Peanuts framing against matched-filter and conventional coding baselines at equal energy, code rate and search budget. Include correlated and instrument-like nulls, blind starts, and unknown timing. | Advance if independently verified decoding clears the prespecified false-alarm and power thresholds. Retain identified failure regimes. |
-| 3b | What does standard relativistic clock theory predict for joint clock–motion observables? | Derive and numerically reproduce the Sorci et al. trapped-ion protocol, with the paper's drive, trap, state preparation, readout and classical comparison model. Compare at least one published observable and document numerical tolerances. | Extend only after reproducing the baseline. Compare any proposed addition with parameter degeneracies, known systematics and attainable precision. |
+| 1 | What can a finite receiver recover through the closed bounce at second order? | Propagate the calculated initial shear and sourced metric response from the exact localized data. Impose the compact-slice charges and compare a smeared, relational receiver observable for the two admissible preparations. | Separate symmetry-invariant and oriented detectors, and quantify a finite-window nonzero response without claiming nonlinear stability. |
+| 2a | Which channels survive changing the vacuum wall or pre-formation state? | Change the angular sector or wall coupling in the analytically transparent benchmark. Work out a pre-nucleation-to-Lorentzian preparation map separately from later retarded injection. | Nonzero response on the actual causal domain and a defined, accessible readout. |
+| 2b | Which quantum observables can carry a controllable bit? | Pull back a physically accessible joint effect in one formation model. Track its flag visibility or test its algebraic locality. | Exhibit a nonscalar pullback on admissible parent preparations, or prove that accessible effects cannot distinguish them. |
+| 3a | Can an unknown receiver acquire and verify a coded temporal signal? | Compose the wall response with a finite measurement window and derive distinguishability for uncertain offsets and phase. Compare Lighthouse and Boiled Peanuts framing to a matched-filter baseline under a declared covariance model. | Identify offset collisions and a provable positive separation for the admissible signal family under the proposed observation model. |
+| 3b | What does standard relativistic clock theory predict for joint clock–motion observables? | Derive the Sorci et al. trapped-ion comparison with the paper's drive, trap, state preparation and joint readout. Identify unresolved restrictions on comparing ordinary clock response to a new dynamical law. | Extend only after reproducing the baseline. Compare any proposed addition with parameter degeneracies, known systematics and attainable precision. |
 | 4 | Which physical degrees of freedom are writable and identifiable? | Specify a preparation, evolution, readout and natural null for one concrete candidate. Calculate outcome laws for two alternative preparations and determine when their laws coincide. | Advance where an invariant observable survives the dynamics and supports discrimination under realistic noise. |
 | 5 | Can either branch be generalized through relational dynamics? | Compare the operational model with Page–Wootters conditional states and Hamilton–Jacobi time under explicit boundary and gauge conventions. | Record which observables or constraints each formulation adds. Preserve equivalence and no-go results. |
 

@@ -83,6 +83,17 @@ coincidence or artistic association alone establishes no physical phenomenon
 or communication. Review unusual sources for ideas that can be formulated
 and checked mathematically. Preserve each original site's purpose and context.
 
+### Continuous research and visible update date
+
+- Continue through successive concrete theoretical problems, independent
+  critiques and literature comparisons within available execution time.
+  A finished report is a record of progress, and the next falsifiable
+  mathematical question remains part of the research program.
+- Update a website candidate only for a meaningful theoretical improvement
+  and with the existing authorization and verification rules satisfied.
+  Present a visible **Last updated: [date]** in place of website version
+  numbers. Keep detailed history in dated research records and Git commits.
+
 ### Website candidates and publishing
 
 These rules supersede earlier instructions about /code pages, pull requests,
