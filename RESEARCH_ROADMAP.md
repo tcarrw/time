@@ -18,16 +18,30 @@ The [Einstein–scalar calculation](research/2026-12-08-mission-002.md)
 separates matter information from geometric readout. The
 [TIME successor](code/index.html#next-steps) presents the current priorities.
 
+## Mission 003 · Theory only
+
+- [Formation, readout and proper time](research/2026-12-08-mission-003.md)
+- [Claim-level repository audit](research/2026-12-08-mission-003-source-audit.md)
+- [Theory classification register](research/THEORY_REGISTER.md)
+
+The closed Einstein–scalar model gives a smooth bounce with two
+relational histories at the same metric. Its flat canonical counterpart
+cannot bounce under the null energy condition. A regular source-free
+seam preserves canonical data. Local quantum postselection can
+distinguish accepted states without changing the unconditional
+daughter marginal. These results constrain possible mechanisms.
+
 ## Active questions and next decisions
 Research is theoretical. Experimental work requires explicit authorization.
 
 | Priority | Question | Next calculation or experiment | Decision criterion |
 | --- | --- | --- | --- |
-| 1 | Can formation carry a parent-controlled imprint? | Derive matching and constraint equations in a specified Einstein–scalar geometry. Identify observable daughter data for at least two parent preparations. | Require an admissible junction and a physically distinguishable daughter observable. |
-| 2a | Can an unknown receiver acquire and verify a coded temporal signal? | Compare Lighthouse beacon acquisition and Boiled Peanuts framing against matched-filter and conventional coding baselines at equal energy, code rate and search budget. Include correlated and instrument-like nulls, blind starts, and unknown timing. | Advance if independently verified decoding clears the prespecified false-alarm and power thresholds. Retain identified failure regimes. |
-| 2b | What does standard relativistic clock theory predict for joint clock–motion observables? | Derive and numerically reproduce the Sorci et al. trapped-ion protocol, with the paper's drive, trap, state preparation, readout and classical comparison model. Compare at least one published observable and document numerical tolerances. | Extend only after reproducing the baseline. Compare any proposed addition with parameter degeneracies, known systematics and attainable precision. |
-| 3 | Which physical degrees of freedom are writable and identifiable? | Specify a preparation, evolution, readout and natural null for one concrete candidate. Calculate outcome laws for two alternative preparations and determine when their laws coincide. | Advance where an invariant observable survives the dynamics and supports discrimination under realistic noise. |
-| 4 | Can either branch be generalized through relational dynamics? | Compare the operational model with Page–Wootters conditional states and Hamilton–Jacobi time under explicit boundary and gauge conventions. | Record which observables or constraints each formulation adds. Preserve equivalence and no-go results. |
+| 1 | Does a relational imprint survive a smooth closed bounce beyond homogeneity? | Derive regular gauge-invariant scalar harmonics through H = 0. Compare localized parent data with observations accessible in the expanding region. | Establish nonzero retarded response and identify whether nonlinear stability is still an open premise. |
+| 2 | Can a vacuum bubble or quantum formation event convey a controllable bit? | Compute signed wall perturbation matching for an explicit bubble. For a quantum instrument, model the physical accessibility of the acceptance flag. | Separate daughter conditioning from an operational transfer between accessible systems. |
+| 3a | Can an unknown receiver acquire and verify a coded temporal signal? | Compare Lighthouse beacon acquisition and Boiled Peanuts framing against matched-filter and conventional coding baselines at equal energy, code rate and search budget. Include correlated and instrument-like nulls, blind starts, and unknown timing. | Advance if independently verified decoding clears the prespecified false-alarm and power thresholds. Retain identified failure regimes. |
+| 3b | What does standard relativistic clock theory predict for joint clock–motion observables? | Derive and numerically reproduce the Sorci et al. trapped-ion protocol, with the paper's drive, trap, state preparation, readout and classical comparison model. Compare at least one published observable and document numerical tolerances. | Extend only after reproducing the baseline. Compare any proposed addition with parameter degeneracies, known systematics and attainable precision. |
+| 4 | Which physical degrees of freedom are writable and identifiable? | Specify a preparation, evolution, readout and natural null for one concrete candidate. Calculate outcome laws for two alternative preparations and determine when their laws coincide. | Advance where an invariant observable survives the dynamics and supports discrimination under realistic noise. |
+| 5 | Can either branch be generalized through relational dynamics? | Compare the operational model with Page–Wootters conditional states and Hamilton–Jacobi time under explicit boundary and gauge conventions. | Record which observables or constraints each formulation adds. Preserve equivalence and no-go results. |
 
 ## Constraints carried forward
 

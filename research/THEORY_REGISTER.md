@@ -1,0 +1,19 @@
+# TIME theory classification register
+
+| Classification | Claim and conditions | Consequence for TIME |
+| --- | --- | --- |
+| Established physics | For canonical scalars in Einstein gravity, scalar momenta are conserved in the homogeneous free-field model and the metric reacts to their squared norm. | The metric can lose distinguishability between distinct matter preparations. |
+| Established physics | Flat FLRW with the null energy condition obeys Ḣ ≤ 0. Regular Einstein–scalar matching without surface sources preserves the induced data. | Neither a smooth flat bounce under these assumptions nor a sign flip written by a regular seam is available. |
+| Established physics | Standard Lorentzian proper time is positive along a nontrivial future-directed timelike curve. A clock may have a species-dependent phase response if its matter dynamics is changed. | Causal structure and clock readings are different quantities. |
+| Established mathematical result with speculative application | Distinguishability contracts under coarse-graining. A trace-preserving local operation leaves the other subsystem's marginal invariant in the tensor-factor setting. | An apparent signal in a conditioned branch need not be a channel. |
+| Established mathematical result with speculative application | In a local quantum instrument with shared unconditional state, perfectly distinguishable accepted states have p₀ + p₁ ≤ 1. | Conditional reliability can come at the expense of success probability. It does not move the flag into the receiver's accessible algebra. |
+| Mathematically consistent but unverified physical hypothesis | The closed two-scalar background admits a smooth bounce when 0 < D < 4/(27λ²). It retains distinct relative-field histories at identical geometry. The ideal readout requires oriented field references. | A connected classical benchmark for inheritance. Stability, practical preparation and readout are open. |
+| Recognized open problem | Universe formation via a black-hole interior or a physically realized topology-changing transition. | No established origin model here gives a controlled parent–daughter message channel. |
+| Recognized open problem | Operational localized algebras and subsystem factorization for the relevant gravitational theory. | State which assumptions are used when importing quantum channel results. |
+| Needs reformulation | Absolute temporal-flow compensation, “temporal matter” and all-scale nesting. | Specify matter actions, source and matching data, and physical observables. Keep clock response distinct from a geometric causal change. |
+| Invalidated claim | E/c³ = m/c as elapsed time, √(ℏc³) as an energy, Gℏ/c³ as dimensionless, and coordinate inversion E ↦ ℏ/E as a discriminator of fundamentality. | Dimensional analysis or invertibility suffices to reject these claims. Alternative dynamical hypotheses need separate predictions. |
+| Invalidated claim | Nonpositive integrated proper time as a criterion for a closed timelike curve. | A future-directed timelike loop still accumulates positive Lorentzian proper time. |
+| Creative or symbolic inspiration | T9 authored unlocks, media, tones and directory, and linkage or motif patterns across the creative sites. | Useful as creative context. They have no independent evidentiary or foundational physics role. |
+
+Sources and conditions are in the [Mission 003 derivations](2026-12-08-mission-003.md)
+and [repository audit](2026-12-08-mission-003-source-audit.md).

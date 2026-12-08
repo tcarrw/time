@@ -23,8 +23,9 @@ sender control.
 
 ## 3. Creative graph labels as a model of decoder ambiguity
 
-The sites in Map, Constellation, T9 and Bridge make visible the role of an
-agreed label, route or key. A concrete way to translate that into mathematics
+The creative pages in Map, Constellation and Bridge, along with the T9
+media-unlock game, illustrate authored labels, routes and keys. The
+group-action model below is an independent mathematical analogy. A concrete way to translate that into mathematics
 is to treat unknown labeling as an action of a finite group G on candidate
 record x. If the decoder sees only the orbit [x], any two records in the same
 orbit have identical outcomes. If the raw record is retained but subjected
