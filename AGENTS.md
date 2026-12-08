@@ -57,6 +57,10 @@ explicit assumptions. Preserve negative results and keep investigating after
 individual approaches fail. Focus on theory. Do not conduct experiments without
 explicit authorization.
 
+### Mandatory Next Steps section on every website candidate
+
+Every new or updated `/code/index.html` must include a clearly visible **Next Steps** section within the website itself, appropriate to that site's existing design and content. It must be part of the fully working, drop-in replacement page, not an external commentary document. Describe (1) the theoretical progress incorporated into this version, (2) current open mathematical or scientific questions and limitations, and (3) the specific next theoretical directions Codex proposes to explore. Distinguish established results from conjectures and do not imply experimental confirmation. Potential future tests may be mentioned as proposals only; remain in the theory-only phase. Keep this section current with the site's actual research, and preserve the site's functionality and visual identity. Do not commit any `/code/index.html` until it works at both `/code/index.html` and the original root location as a complete replacement, and obey the existing unreviewed-candidate protection rule.
+
 ### End-of-session change log
 
 Report theoretical progress, new mathematical insights, negative results and
