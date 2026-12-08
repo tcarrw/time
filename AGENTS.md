@@ -22,3 +22,55 @@ Treat TIME as an open research program in mathematics and theoretical physics, p
 - Maintain [the central research roadmap](RESEARCH_ROADMAP.md) and dated research notes covering active hypotheses, derivations, open problems, failed approaches, constraints, connections and prioritized next steps.
 - Update independent /code pages as research progresses. Preserve the original websites.
 - Begin each session by reviewing the roadmap, the evidence and the latest research notes.
+## Cross-repository research and publishing
+
+### Central question
+
+Investigate the theoretical possibility that other universes exist, including
+parent–daughter relationships. Ask whether a parent civilization could transmit
+information during daughter formation (imprint on initial or boundary data) or
+through a physically permissible mechanism after formation (injection). Explore
+what this would require of time, distance, energy, geometry, causality and
+information. A hypothetical payload could help daughter observers discover new
+physics, understand their universe or establish contact. Assume neither the
+existence of a message nor the possibility of communication. Identify precisely
+what mathematics and physics each model requires.
+
+### Cross-repository investigation
+
+Read repository sources and existing website content, including projects outside
+the initial TIME map. For each project identify the concepts it investigates,
+established results, known open problems, unsupported claims, specifically
+disproved claims, mathematical directions and useful connections to TIME or
+other projects. Rank projects by their potential contribution to the central
+question and explain each ranking. Update rankings as evidence changes.
+Novelty of a speculation alone carries no ranking weight.
+
+### Theoretical development
+
+Investigate TIME's message-detection and foundational time-physics approaches
+independently and examine their connections. Compare standard physics with
+different admissible initial or boundary conditions, unexplored solutions,
+alternative interpretations, deeper theories of time and modifications of
+physical laws. Include the possibility that established physics suffices under
+explicit assumptions. Preserve negative results and keep investigating after
+individual approaches fail. Focus on theory. Do not conduct experiments without
+explicit authorization.
+
+### Independent publishing
+
+Maintain the independent `/code/index.html` in each applicable website
+repository. Use it for independent analysis, derivations, rankings, open
+questions and proposals for future experiments. Never modify the original
+homepages. Publish through GitHub. Do not access Vercel directly.
+Keep the central roadmap and research records in
+[TIME](https://github.com/tcarrw/time).
+
+### End-of-session change log
+
+Report theoretical progress, new mathematical insights, negative results and
+open questions, changes to repository rankings, and the next theoretical
+investigation. List only the `/code/index.html` pages changed in that session.
+For each changed page provide its full clickable public URL under the actual
+`plnt.earth` subdomain and distinguish published changes from pending pull
+requests. Continue the research across sessions.

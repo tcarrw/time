@@ -1,17 +1,19 @@
 # TIME research roadmap
 
-Updated 2026-12-08. See [research directives](AGENTS.md),
+Updated 2026-12-08. See the [parent–daughter theoretical baseline](research/2026-12-08-parent-daughter.md) and [cross-repository rankings](research/RANKINGS.md). See [research directives](AGENTS.md),
 [the repository map](research/REPOSITORY_MAP.md) and
 [the initial research record](research/2026-12-08-foundations.md).
 
 ## Active questions and next decisions
+Research is theoretical. Experimental work requires explicit authorization.
 
 | Priority | Question | Next calculation or experiment | Decision criterion |
 | --- | --- | --- | --- |
-| 1a | Can an unknown receiver acquire and verify a coded temporal signal? | Compare Lighthouse beacon acquisition and Boiled Peanuts framing against matched-filter and conventional coding baselines at equal energy, code rate and search budget. Include correlated and instrument-like nulls, blind starts, and unknown timing. | Advance if independently verified decoding clears the prespecified false-alarm and power thresholds. Retain identified failure regimes. |
-| 1b | What does standard relativistic clock theory predict for joint clock–motion observables? | Derive and numerically reproduce the Sorci et al. trapped-ion protocol, with the paper's drive, trap, state preparation, readout and classical comparison model. Compare at least one published observable and document numerical tolerances. | Extend only after reproducing the baseline. Compare any proposed addition with parameter degeneracies, known systematics and attainable precision. |
-| 2 | Which physical degrees of freedom are writable and identifiable? | Specify a preparation, evolution, readout and natural null for one concrete candidate. Calculate outcome laws for two alternative preparations and determine when their laws coincide. | Advance where an invariant observable survives the dynamics and supports discrimination under realistic noise. |
-| 3 | Can either branch be generalized through relational dynamics? | Compare the operational model with Page–Wootters conditional states and Hamilton–Jacobi time under explicit boundary and gauge conventions. | Record which observables or constraints each formulation adds. Preserve equivalence and no-go results. |
+| 1 | Can formation carry a parent-controlled imprint? | Derive matching and constraint equations in a specified Einstein–scalar geometry. Identify observable daughter data for at least two parent preparations. | Require an admissible junction and a physically distinguishable daughter observable. |
+| 2a | Can an unknown receiver acquire and verify a coded temporal signal? | Compare Lighthouse beacon acquisition and Boiled Peanuts framing against matched-filter and conventional coding baselines at equal energy, code rate and search budget. Include correlated and instrument-like nulls, blind starts, and unknown timing. | Advance if independently verified decoding clears the prespecified false-alarm and power thresholds. Retain identified failure regimes. |
+| 2b | What does standard relativistic clock theory predict for joint clock–motion observables? | Derive and numerically reproduce the Sorci et al. trapped-ion protocol, with the paper's drive, trap, state preparation, readout and classical comparison model. Compare at least one published observable and document numerical tolerances. | Extend only after reproducing the baseline. Compare any proposed addition with parameter degeneracies, known systematics and attainable precision. |
+| 3 | Which physical degrees of freedom are writable and identifiable? | Specify a preparation, evolution, readout and natural null for one concrete candidate. Calculate outcome laws for two alternative preparations and determine when their laws coincide. | Advance where an invariant observable survives the dynamics and supports discrimination under realistic noise. |
+| 4 | Can either branch be generalized through relational dynamics? | Compare the operational model with Page–Wootters conditional states and Hamilton–Jacobi time under explicit boundary and gauge conventions. | Record which observables or constraints each formulation adds. Preserve equivalence and no-go results. |
 
 ## Constraints carried forward
 
