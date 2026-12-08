@@ -22,6 +22,7 @@ Treat TIME as an open research program in mathematics and theoretical physics, p
 - Maintain [the central research roadmap](RESEARCH_ROADMAP.md) and dated research notes covering active hypotheses, derivations, open problems, failed approaches, constraints, connections and prioritized next steps.
 - Update independent /code pages as research progresses. Preserve the original websites.
 - Begin each session by reviewing the roadmap, the evidence and the latest research notes.
+
 ## Cross-repository research and publishing
 
 ### Central question
@@ -74,3 +75,16 @@ investigation. List only the `/code/index.html` pages changed in that session.
 For each changed page provide its full clickable public URL under the actual
 `plnt.earth` subdomain and distinguish published changes from pending pull
 requests. Continue the research across sessions.
+
+### Complete Illumina mapping
+
+Maintain separate records for the full framework, repository and website
+relationships, scientific and mathematical dependencies, idea history, and
+potential directions for new physics. Include creative, symbolic, philosophical,
+mathematical, scientific and organizational projects. Rank each project by
+relevance to TIME with its contribution, evidentiary status and limitations.
+Mark uncertain affiliation and distinguish documentary links, motifs and
+creative inspiration from physical dependencies. A recurring pattern,
+coincidence or artistic association alone establishes no physical phenomenon
+or communication. Review unusual sources for ideas that can be formulated
+and checked mathematically. Preserve each original site's purpose and context.

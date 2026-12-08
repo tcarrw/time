@@ -24,16 +24,26 @@ The ranks are provisional. Source claims are evaluated at the stated level.
 | 16 | [dimensions](https://github.com/tcarrw/dimensions) | Extra-dimensional models are established research frameworks. Additional temporal-charge dimensions lack a specified, validated dynamics. | Check signature, hyperbolicity and observable propagation in any proposed metric before entertaining a channel. |
 | 17 | [fieldlab](https://github.com/tcarrw/fieldlab) | Measurement and controls are useful methodology. Mechanical demonstrations alone do not test cosmological inheritance. | Extract requirements for calibration and model comparison for future proposals. Current work is theoretical. |
 | 18 | [intelligence](https://github.com/tcarrw/intelligence) | Threshold models can describe nonlinear transitions. Temporal-charge explanations of intelligence are unsupported by the phase-scale identity. | Consider observer selection as a mathematical conditioning problem with declared priors. Keep biological analogies separate from junction dynamics. |
+| 19 | [t9](https://github.com/tcarrw/t9) | The terminal is creative signal-translation software. Its encoding and decoding rules are explicit user-designed conventions. | Use many-to-one encodings as a benchmark for code collisions and independent verification. A successful in-site decode demonstrates the specified decoder. |
+| 20 | [bridge](https://github.com/tcarrw/bridge) | The handoff hub presents a staged organizational workflow. The links document intended routes and clearance states. | Use the route graph to distinguish reachability from channel evidence. The staged handoffs suggest a checklist for formation, propagation and readout. |
+| 21 | [map](https://github.com/tcarrw/map) | The project map organizes pages by cognitive lenses and topical anchors. Its taxonomy is documentary and interpretive. | Use the anchor system to locate cross-links and trace provenance. Treat graph vertices and edge types as annotations before testing any mathematical model. |
+| 22 | [constellation](https://github.com/tcarrw/constellation) | The constellation visualizes a creative pantheon and watchmen. Its labels and locations are authored associations. | Analyze which graph features survive relabeling and which require an agreed key. This is a model of decoder ambiguity within an authored system. |
+| 23 | [infinity](https://github.com/tcarrw/infinity) | The hub links explainers about Cantor, choice and Banach–Tarski. These are mathematical topics with explicit axiomatic assumptions. | Use the collection as a reminder to identify the measurable quantities and permitted transformations before proposing a physical interpretation. |
+| 24 | [choice](https://github.com/tcarrw/choice) | The axiom of choice is a mathematical axiom with familiar equivalents in ZF. Existence theorems can be nonconstructive. | Separate existence of a selector from a physically computable decoder. Require an explicit selection rule when claiming an operational channel. |
+| 25 | [cantor](https://github.com/tcarrw/cantor) | Cantor’s diagonal argument and distinctions between cardinalities are mathematical results. Ontological claims about physical infinities need independent models. | Separate cardinality of a state space from channel capacity under finite precision and specified noise. |
+| 26 | [bantar](https://github.com/tcarrw/bantar) | Banach–Tarski relies on nonmeasurable pieces and ideal mathematical transformations. Physical operations on ordinary matter require their own dynamical model. | Use the example to audit whether proposed universe junctions preserve a measure or merely exhibit an abstract decomposition. |
 
 Genesis (helloworld), Big Bang, Travel, Illumina, Storage, Return and
 Dimensions enter the ranked shortlist in this session. Contact and Genesis
 lead the formation question. Lighthouse and Boiled Peanuts become receiver
 and verification work once a channel is specified.
 
-The [repository map](REPOSITORY_MAP.md) supplies the complete public inventory.
-Primary website titles and sections were screened for direct relevance.
-Set theory projects (Cantor, Choice, Banach–Tarski and Infinity) provide useful
-mathematical background. Their current material gives no physical junction
-or receiver mechanism. Biological applications of temporal charge and
-creative, navigation and unrelated software repositories are outside this
-shortlist. A source-level audit of every claim remains open.
+The eight new shortlist entries cover authored decoding, route graphs and
+mathematical prerequisites. T9 leads those entries because its explicit
+conventions expose decoder collisions. The navigation projects record
+provenance. The set-theory projects establish abstract distinctions that can
+help audit physical claims.
+
+See [the complete inventory](ILLUMINA_FRAMEWORK.md) for the relevance bands and
+limitations of the remaining repositories, and [the website map](REPOSITORY_MAP.md)
+for documentary relationships. A claim-by-claim audit remains open.

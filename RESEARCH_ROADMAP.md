@@ -4,6 +4,14 @@ Updated 2026-12-08. See the [parent–daughter theoretical baseline](research/20
 [the repository map](research/REPOSITORY_MAP.md) and
 [the initial research record](research/2026-12-08-foundations.md).
 
+## Illumina maps
+
+- [Complete framework and relevance inventory](research/ILLUMINA_FRAMEWORK.md)
+- [Repository and website relationships](research/REPOSITORY_MAP.md)
+- [Scientific and mathematical dependencies](research/DEPENDENCY_MAP.md)
+- [Historical development](research/HISTORICAL_MAP.md)
+- [Potential directions for new physics](research/NEW_PHYSICS_DIRECTIONS.md)
+
 ## Active questions and next decisions
 Research is theoretical. Experimental work requires explicit authorization.
 
@@ -43,6 +51,8 @@ Research is theoretical. Experimental work requires explicit authorization.
 | [Zeta](https://github.com/tcarrw/zeta) and [Tau](https://github.com/tcarrw/tau) | Reconstruct historical reparameterizations and verify the provenance of reported null results before reusing them. |
 
 ## Record for each session
+
+[December 8 session change log](research/2026-12-08-session-log.md)
 
 Pin the source revisions. Record the question, assumptions, derivation or
 reproduction commands, evidence level, comparison models, negative
