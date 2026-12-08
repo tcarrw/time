@@ -1,0 +1,814 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>TIME v10.0 · Experimental Foundations of Time | plnt.earth</title>
+<meta name="description" content="A research program investigating possible inherited information, signal recognition, and the deeper physical structure of time.">
+<meta name="author" content="Tristan White">
+<meta name="date" content="2026-12-08">
+<link rel="canonical" href="https://time.plnt.earth/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TIME v10.0 · Experimental Foundations of Time">
+<meta property="og:description" content="A research record connecting a working contact hypothesis, Zipf-based information detection, signal decoding, and testable questions about time.">
+<meta property="og:url" content="https://time.plnt.earth/">
+<style>
+:root{
+  color-scheme:dark;--bg:#080b12;--panel:#101725;--panel2:#0c1320;
+  --ink:#e9edf5;--muted:#9ba8bd;--soft:#697991;--line:#263247;
+  --accent:#9b8cff;--accent2:#79d5c8;--warn:#e6bd75;--bad:#e58d91;
+  --good:#8bd2ad;--max:1080px
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:radial-gradient(900px 600px at 10% -10%,rgba(115,94,220,.13),transparent 65%),radial-gradient(800px 500px at 100% 0%,rgba(70,160,160,.08),transparent 60%),var(--bg);color:var(--ink);font:16px/1.72 ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:#b6b0ff;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+header{padding:72px 0 30px;text-align:center}
+.kicker,.eyebrow{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent2);font-weight:700}
+.mark{font-size:clamp(3.5rem,10vw,6.5rem);line-height:1.05;font-family:Georgia,serif;color:var(--accent);margin:12px 0}
+h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.08;letter-spacing:-.045em;margin:0}
+.subtitle{font-size:1.08rem;color:var(--muted);max-width:700px;margin:18px auto 0}
+.meta{font-size:.82rem;color:var(--soft);margin-top:20px}
+.statusline{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:24px auto}
+.pill{border:1px solid var(--line);border-radius:99px;padding:5px 11px;font-size:.75rem;color:var(--muted)}
+.pill.good{border-color:#315a48;color:var(--good)}.pill.warn{border-color:#685436;color:var(--warn)}
+nav{position:sticky;top:0;z-index:10;background:rgba(8,11,18,.92);backdrop-filter:blur(14px);border-block:1px solid var(--line)}
+.navinner{display:flex;gap:18px;align-items:center;overflow:auto;white-space:nowrap;padding:12px 0;font-size:.82rem}
+.navbrand{font-weight:800;letter-spacing:.12em;color:var(--ink);margin-right:8px}
+.navinner a{color:var(--muted)}.navinner a:hover{color:var(--ink)}
+main{padding:28px 0 70px}
+section{padding:34px 0;border-bottom:1px solid var(--line)}
+section:last-child{border-bottom:0}
+h2{font-size:clamp(1.45rem,3vw,2rem);letter-spacing:-.025em;margin:0 0 14px}
+h3{font-size:1.08rem;margin:26px 0 8px}
+p{margin:10px 0;color:#d5dce8}
+.lead{font-size:1.13rem;color:#c4cede;max-width:850px}
+.muted{color:var(--muted)}.small{font-size:.87rem;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0}
+.grid>*{min-width:0}
+.card{background:linear-gradient(180deg,rgba(255,255,255,.025),rgba(255,255,255,.008));border:1px solid var(--line);border-radius:15px;padding:19px}
+.card h3{margin:0 0 8px}
+.callout{border:1px solid var(--line);border-left:3px solid var(--accent);background:var(--panel2);border-radius:10px;padding:17px 19px;margin:18px 0}
+.callout.good{border-left-color:var(--good)}.callout.warn{border-left-color:var(--warn)}.callout.bad{border-left-color:var(--bad)}
+.eq{display:block;overflow-x:auto;background:#070c15;border:1px solid #202b3d;border-radius:10px;padding:16px 18px;margin:13px 0;font:1.03rem/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;color:#e7e3ff;white-space:nowrap}
+.eq.center{text-align:center}
+table{border-collapse:collapse;width:100%;margin:16px 0;font-size:.9rem}
+th,td{border-bottom:1px solid var(--line);padding:11px 10px;text-align:left;vertical-align:top}
+th{color:var(--muted);font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;background:rgba(255,255,255,.025)}
+td{color:#d6deea}
+.tag{font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;font-weight:800;white-space:nowrap}
+.tag.good{color:var(--good)}.tag.warn{color:var(--warn)}.tag.bad{color:var(--bad)}
+ul,ol{padding-left:22px;color:#d5dce8}li{margin:6px 0}
+details{border:1px solid var(--line);border-radius:11px;padding:14px 17px;margin:12px 0;background:rgba(255,255,255,.015)}
+summary{cursor:pointer;font-weight:650;color:#dce3ef}
+details p{margin-bottom:0}
+.code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;color:#dcd7ff}
+footer{padding:35px 0 55px;text-align:center;color:var(--soft);font-size:.83rem}
+footer a{margin:0 7px}
+.anchor{scroll-margin-top:90px}
+@media(max-width:720px){.wrap{width:min(100% - 28px,var(--max))}header{padding:50px 0 24px}.grid{grid-template-columns:1fr}section{padding:27px 0}table{font-size:.82rem}th,td{padding:9px 7px}}
+@media print{body{background:#fff;color:#111}nav{display:none}.card,.callout,.eq{background:#fff;color:#111;border-color:#aaa}p,li,td{color:#222}a{color:#333}}
+
+.buttonlink{display:inline-block;border:1px solid var(--line);border-radius:9px;padding:8px 12px;color:var(--ink);background:var(--panel);font-size:.88rem}
+.status{font-weight:750;font-size:.72rem;letter-spacing:.07em;text-transform:uppercase}
+.status.established{color:var(--good)}.status.hypothesis{color:var(--warn)}.status.retired{color:var(--bad)}
+.note{font-size:.84rem;color:var(--muted)}
+.priorities{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:0;margin:20px 0;list-style:none;counter-reset:priority}
+.priorities li{counter-increment:priority;min-width:0;margin:0;padding:19px;border:1px solid var(--line);border-radius:15px;background:var(--panel)}
+.priorities h3{margin:0 0 8px}
+.priorities h3::before{content:counter(priority) ". ";color:var(--accent2)}
+.table-scroll{overflow-x:auto}
+a:focus-visible,button:focus-visible,summary:focus-visible,.table-scroll:focus-visible{outline:2px solid var(--accent2);outline-offset:3px}
+@media(max-width:720px){.priorities{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#cycleProgressBar{transition:none !important}}
+@media print{.priorities li{background:#fff;color:#111;border-color:#aaa}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="kicker">plnt.earth · research record · v10.0</div>
+  <div class="mark">τ</div>
+  <h1>Experimental Foundations of Time</h1>
+  <p class="subtitle">A research program investigating possible inherited information, signal recognition, and the deeper physical structure of time.</p>
+  <div class="meta" id="liveMeta">Loading lunar research calendar…</div>
+  <div class="statusline">
+    <span class="pill good">Established physics preserved</span>
+    <span class="pill warn">New theory not established</span>
+    <span class="pill">Testability is the objective</span>
+  </div>
+  <a class="buttonlink" href="#next-steps">Next Steps</a>
+</header>
+<nav aria-label="Primary navigation"><div class="wrap navinner">
+  <span class="navbrand">TIME</span>
+  <a href="#overview">Overview</a><a href="#origin">Origin &amp; architecture</a><a href="#foundations">Foundations</a>
+  <a href="#next-steps">Next Steps</a><a href="#research">Research questions</a><a href="#tests">Synchronization &amp; clocks</a><a href="#register">Equation register</a>
+  <a href="#archive">Archive</a><a href="#illumina">Illumina</a><a href="#roadmap">Roadmap</a><a href="#network">PLNT network</a><a href="#references">References</a><a href="#contact">Integrity</a>
+</div></nav>
+<main class="wrap">
+<section id="overview" class="anchor">
+  <div class="eyebrow">01 · Premise and approach</div>
+  <h2>If a civilization could seed a universe, what would it have to do to leave a message?</h2>
+  <p class="lead">TIME studies two questions. What does it take for information to survive cosmic evolution and remain recognizable? What can proper time, energy, and geometry tell us about the physical limits of that process?</p>
+  <div class="callout"><strong>Conditional hypothesis.</strong> If a parent universe could form a daughter universe, an imprint would require a parent-controlled change in the daughter’s admissible initial data. Injection after formation would require a causal path or an explicit interaction that changes what a daughter observer can measure. The existence of either universe relationship or channel is open.</div>
+  <div class="callout"><strong>Relation to SETI.</strong> TIME borrows the discipline of specifying a signal model, accounting for false alarms, and requiring independent confirmation. A formation imprint would have to survive from the proposed formation event to the observation epoch. A later injection would have its own propagation and survival constraints.</div>
+
+  <h3>The argument, step by step</h3>
+  <p>Each step can fail independently, and each is labeled by how well supported it currently is.</p>
+  <div style="overflow-x:auto"><table>
+    <tr><th>Step</th><th>Claim</th><th>Status</th></tr>
+    <tr><td>1 · Motive</td><td>An advanced civilization facing heat death would want to persist beyond its universe, and a creator of a new universe would want to be able to communicate with it.</td><td class="status hypothesis">Plausible, not testable alone</td></tr>
+    <tr><td>2 · Capability</td><td>A viable model would have to permit formation of a daughter universe or a physical interaction across the proposed boundary.</td><td class="status hypothesis">Speculative</td></tr>
+    <tr><td>3 · Encoding</td><td>Distinct sender choices would have to change admissible daughter data or later observable outcomes.</td><td class="status hypothesis">Depends on step 2</td></tr>
+    <tr><td>4 · Survival and detection</td><td>The encoding survives evolution and remains readable with conventions the receiver can infer or independently reconstruct.</td><td class="status hypothesis">Constrained by physics (below)</td></tr>
+  </table></div>
+
+  <h3>Two sides, one coupling</h3>
+  <p>The program attacks from two directions and does not require either to be proven first.</p>
+  <div class="grid">
+    <div class="card"><h3>The message side</h3><p>What could a surviving, recognizable, decodable signal look like, and how would we search for it in data that appears random? Zipf and related statistics are candidate tools, not verdicts.</p><p class="status hypothesis">Detection question</p></div>
+    <div class="card"><h3>The time side</h3><p>Do quantum phase, proper time, action, energy and geometry contain an unrecognized relationship that makes a new, measurable prediction?</p><p class="status hypothesis">Foundational physics question</p></div>
+  </div>
+  <div class="callout good"><strong>The coupling: writable parameters.</strong> A sender can only write into what the underlying theory leaves free: dimensionless constants, initial conditions, topology. Quantities the theory fixes cannot carry a message. So a theory of time that identifies which parameters are free also identifies where to search. In the other direction, a decodable structure in those parameters would constrain what the theory can be. Progress on either side narrows the other, and neither needs to be established first.</div>
+
+  <h3>Three problems any one-way sender must solve</h3>
+  <p>The structure of the Lighthouse, Jupiter and Carrier Pigeon pages is kept here as a concept: any one-way message to an unknown receiver faces the same three problems. These are requirements of the channel, not guesses about a mind. The older sibling pages implement them with details that predate this version and may differ from current positions.</p>
+  <p><strong>Convergent Rendezvous Principle.</strong> The Illumina page (v1.0, September 2025) proposed that independent senders facing the same mathematical and physical constraints would converge on similar conventions: short prime-length headers, compact error-correcting codes, dimensionless anchors, and optional topology flags. This is a hypothesis, not an established result. Human-designed codes converging shows shared engineering constraints, not that other senders would, and the claim that selection pressure drives the convergence still needs a mathematical model.</p>
+  <div class="grid">
+    <div class="card"><h3>Acquisition · Beacon</h3><p>How does a receiver notice that something is there? In the cosmic setting: a structure that is non-random and recognizable without knowing the code, sitting where randomness would otherwise be expected.</p><p class="status hypothesis">Lighthouse</p></div>
+    <div class="card"><h3>Shared reference · Address and clock</h3><p>How do sender and receiver agree on location and timing without shared units? Ratios of natural timescales or a reproducible calibration can supply a shared reference. A reference alone supplies no selectable payload.</p><p class="status hypothesis">Jupiter / ephemeris key</p></div>
+    <div class="card"><h3>Durable payload · Courier</h3><p>How does the content survive the gap between sending and reading, and how can a receiver verify it? Place it in the most durable carrier and frame it with synchronization, error correction and a checksum.</p><p class="status hypothesis">Carrier Pigeon / Boiled Peanuts</p></div>
+    <div class="card"><h3>Verification</h3><p>For a fixed framing and a null model with a uniformly random 16-bit check value independent of the candidate payload, one attempt passes with probability 2<sup>−16</sup>. A search over many framings needs a bound for the entire search. A checksum alone supplies no evidence of sender identity.</p><p class="status hypothesis">Verification principle</p></div>
+  </div>
+
+  <h3>Frame and payload</h3>
+  <div class="callout good"><strong>A shared frame can make an unknown payload readable.</strong> The address, clock and header can use structures that the receiver can reconstruct independently. To carry a selectable payload, at least two sender choices must lead to different observable outcome distributions. A quantity fixed across all choices can serve as a reference.</div>
+
+  <h3>How strong is each constraint?</h3>
+  <div style="overflow-x:auto"><table>
+    <tr><th>Layer</th><th>Basis</th><th>Examples</th><th>Testability</th></tr>
+    <tr><td>1 · Forced by channel physics</td><td>Requirements any message must meet to arrive</td><td>Evolution and readout retain a distinguishable difference. Ratios or calibrated references can make the encoding independent of shared units.</td><td>Strongest; each follows from the physics</td></tr>
+    <tr><td>2 · Convergent design</td><td>Natural solutions to the three problems above</td><td>Beacon, shared clock or address, durable framed payload; convergence on prime-length headers and compact codes (Convergent Rendezvous Principle)</td><td>Each specific sender-model predicts a signature and can be excluded</td></tr>
+    <tr><td>3 · Intent and psychology</td><td>Guesses about what a sender would choose</td><td>Preferred symbols, encodings, cultural content</td><td>Weakest; kept separate and labeled</td></tr>
+  </table></div>
+  <p class="small">Any single sender-model is falsifiable if it predicts a specific signature. The family of all sender-models is not: no result rules out every possible sender. The program therefore aims to bound the search, as SETI does, not to refute the premise outright. Null results are expected and are results.</p>
+
+  <div class="callout warn"><strong>Zipf is a candidate detector, not a verdict.</strong> Natural processes and even random typing produce Zipf-like distributions without any sender. The target is residual structure that survives comparison with realistic null models: for example, conditional entropy across block lengths, compressibility, and decoding that passes an independent check on held-out data.</div>
+  <div class="callout warn"><strong>Historical equation status.</strong> The original UTEG expression T = E/c³ = m/c fails dimensional analysis and remains retired as a physical time equation. Earlier sibling pages (Contact, Heat Death, Lighthouse, Boiled Peanuts) were written before this change and are unchanged; this page supersedes them where they differ. Preserving the broader research question does not restore the expression or assume a replacement.</div>
+</section>
+
+<section id="next-steps" class="anchor">
+  <div class="eyebrow">Research priorities</div>
+  <h2>Next Steps</h2>
+  <p class="lead">TIME’s current phase is theoretical. The priorities below favor questions that discriminate between explicit models and can be investigated with established tools.</p>
+  <ol class="priorities">
+    <li>
+      <h3>Derive an admissible formation and readout model</h3>
+      <p><span class="status hypothesis">Open · speculative application</span></p>
+      <p>Einstein–scalar evolution supplies a controlled example of identical geometry with distinct matter data. A daughter universe, a formation junction and parent control remain unestablished. The next calculation should specify a matching hypersurface, check its gravitational and matter constraints, and identify a gauge-invariant readout whose predicted outcomes differ between two parent preparations.</p>
+      <p class="small"><a href="https://github.com/tcarrw/contact">Contact</a> defines the inheritance and readout questions. <a href="https://github.com/tcarrw/manifolddynamics">Manifold Dynamics</a> raises geometry and causal-matching questions whose proposed couplings need derivation. <a href="https://github.com/tcarrw/helloworld">Genesis</a> supplies candidate formation scenarios to narrow to one explicit model.</p>
+    </li>
+    <li>
+      <h3>Bound acquisition and decoding under unknown conventions</h3>
+      <p><span class="status established">Established mathematics · open receiver model</span></p>
+      <p>The 01/10 example proves a limit of rank statistics. Derive what remains distinguishable when alignment, clock offset and labels are unknown. Compare explicit noise and correlated null models, and account for all tested framings before assigning a false-alarm bound.</p>
+      <p class="small"><a href="https://github.com/tcarrw/lighthouse">Lighthouse</a> supplies acquisition and synchronization questions. <a href="https://github.com/tcarrw/boiledpeanuts">Boiled Peanuts</a> supplies framing, error correction and verification. <a href="https://github.com/tcarrw/fieldlab">Field Lab</a> offers examples of specifying controls and observables. <a href="https://github.com/tcarrw/t9">T9</a> offers an authored example of how a shared decoding convention removes ambiguity.</p>
+    </li>
+    <li>
+      <h3>Establish the proper-time clock baseline</h3>
+      <p><span class="status established">Established clock physics · open comparison</span></p>
+      <p>Single-gap Ramsey readouts repeat after 2πℏ/ΔE. Work through the published trapped-ion Hamiltonian and derive the joint clock–motion observables before asking whether any proposed effect extends the baseline. The historical E/c³ time identification remains dimensionally invalid.</p>
+      <p class="small"><a href="https://github.com/tcarrw/tau">Tau</a> documents historical phase-scale notation to reconcile with observable energy gaps. <a href="https://github.com/tcarrw/zeta">Zeta</a> records an earlier scaling proposal and reported null result whose provenance still needs checking.</p>
+    </li>
+    <li>
+      <h3>Constrain what can survive cosmic evolution</h3>
+      <p><span class="status hypothesis">Established constraints · unexplored carrier models</span></p>
+      <p>Calculate how expansion, coarse-graining and finite readout precision change distinguishability. Cosmic acceleration and mathematical self-similarity are established in their respective domains. Temporal matter and physical nesting across all scales lack a demonstrated channel.</p>
+      <p class="small"><a href="https://github.com/tcarrw/darkenergy">Dark Energy</a> motivates comparison with standard expansion and perturbations. <a href="https://github.com/tcarrw/fractals">Fractals</a> suggests multiscale observables to audit against ordinary stochastic models. <a href="https://github.com/tcarrw/heatdeath">Heat Death</a> raises resource and persistence constraints for physical records.</p>
+    </li>
+  </ol>
+  <p class="small"><a href="https://github.com/tcarrw/time/blob/main/RESEARCH_ROADMAP.md">Research roadmap</a> · <a href="https://github.com/tcarrw/time/blob/main/research/ILLUMINA_FRAMEWORK.md">Illumina framework map</a> · <a href="https://github.com/tcarrw/time/blob/main/research/2026-12-08-mission-002.md">Detailed derivations</a></p>
+</section>
+
+<section id="origin" class="anchor">
+  <div class="eyebrow">02 · Origin and working hypothesis</div>
+  <h2>From the original time question to a search for inherited information</h2>
+  <p class="lead">The project began by asking whether time, distance, and energy might be connected through a deeper physical relationship. The current direction adds a second question: if information could be carried into our universe from an older civilization or an earlier cosmic lineage, what traces would it leave, and could those traces reveal something about time?</p>
+  <h3>The original proposed expression</h3>
+  <div class="eq center">T = E/c³ = m/c</div>
+  <p>The expression followed from an attempt to identify an energy- and mass-related quantity with time. In SI units, both E/c³ and m/c have dimensions kg·s/m, not seconds. Their algebraic equality follows from E = mc², but neither side is a time quantity.</p>
+  <div class="callout bad"><strong>Retired claim.</strong> T = E/c³ = m/c is not a valid equation for time. No replacement equation is assumed. The dimensional failure retires conclusions that depend on this identification, but it does not settle every question that motivated the original investigation.</div>
+  <h3>Current working hypothesis: inherited information and contact</h3>
+  <p>The contact hypothesis asks whether an older civilization, an earlier universe in a cosmic lineage, or another physically connected domain could encode information that survives into our observable universe. The encoding need not resemble ordinary language or arrive as a conventional radio transmission. It could be carried by statistical relationships, temporal patterns, correlations, boundary conditions, or other persistent physical structure.</p>
+  <p>This premise does not decide who the sender is, whether the source is biological, whether the mechanism involves black holes or daughter universes, or whether the information was intentionally sent. Those are alternative mechanisms to investigate, not assumptions required by the detection program.</p>
+  <h3>Zipf as a discovery tool</h3>
+  <p>Zipf's law and related rank-frequency statistics are candidate tools for searching data that appears random or unstructured. The goal is not simply to find a power law. The goal is to identify a reproducible statistical fingerprint, characterize its residual structure, and determine whether that structure supports a stable decoding procedure. Zipf-like distributions can also arise from ordinary processes, so the analysis must compare against realistic null models, preserve blind test data, and account for the full search space.</p>
+  <h3>Lighthouse and Boiled Peanuts as the recognition and decoding architecture</h3>
+  <div class="grid">
+    <div class="card"><h3>Lighthouse · Recognize and synchronize</h3><p><a href="https://lighthouse.plnt.earth">lighthouse.plnt.earth</a></p><p>A recognizable beacon or temporal signature helps a receiver acquire a candidate signal, estimate its timing, synchronize, and distinguish it from noise and false alarms.</p><p class="status hypothesis">Detection and synchronization method</p></div>
+    <div class="card"><h3>Boiled Peanuts · Frame, decode, verify</h3><p><a href="https://boiledpeanuts.plnt.earth">boiledpeanuts.plnt.earth</a></p><p>The courier, beacon, and astronomical-address design supplies a model for message framing, checksums, error correction, reconstruction, and independent verification. It is an engineering architecture to test, not evidence that a cosmic message has been found.</p><p class="status hypothesis">Encoding and verification method</p></div>
+    <div class="card"><h3>Contact · Search for the fingerprint</h3><p><a href="https://contact.plnt.earth">contact.plnt.earth</a></p><p>Cross-scale and rank-frequency ideas motivate searches for statistical structure in physical data. Each proposed signature needs a precise definition, a physical data source, null models, and a decoding or validation criterion.</p><p class="status hypothesis">Working detection hypothesis</p></div>
+    <div class="card"><h3>TIME · Investigate temporal structure</h3><p>TIME studies whether the same information-bearing patterns could be expressed through event intervals, phase relationships, clock correlations, energy scales, or spacetime geometry.</p><p class="status hypothesis">Foundational physics question</p></div>
+  </div>
+  <div class="callout"><strong>How the pieces fit.</strong> Zipf is a candidate search and fingerprinting method. Lighthouse addresses recognition, acquisition, and synchronization. Boiled Peanuts addresses message structure, error correction, decoding, and verification. TIME investigates the physical and temporal principles that could make an information pattern persist. The architecture is a research program; its success in a designed communication test would not by itself establish extraterrestrial or inter-universe contact.</div>
+  <h3>Two discoveries may be related, but neither is a prerequisite for the other</h3>
+  <ol>
+    <li><strong>Information discovery:</strong> identify a reproducible, decodable structure in physical data that is not adequately explained by known processes or analysis artifacts.</li>
+    <li><strong>Temporal discovery:</strong> derive a dimensionally consistent relationship involving time, energy, phase, information, or geometry that makes a new measurable prediction.</li>
+  </ol>
+  <p>A result in either direction can guide the other. We do not need to prove the contact hypothesis before studying temporal physics, or discover a new time equation before testing whether physical data contains recoverable information.</p>
+  <h3>Other project branches</h3>
+  <p>Heat Death supplies the long-term thermodynamic motivation: whether information and observers can persist as usable free-energy gradients diminish. Manifold Dynamics may provide mathematical tools for geometry or topology once its specific claims are audited. Dark Energy, Zeta, Intelligence, Illumina, Anchors, Elevator, and the other branches remain part of the project's history and supporting work; they are not presumed to demonstrate a shared mechanism.</p>
+</section>
+
+<section id="foundations" class="anchor">
+  <div class="eyebrow">03 · Established physics</div>
+  <h2>Relationships we can safely build from</h2>
+  <h3>Quantum phase and energy</h3>
+  <div class="eq center">Ψ(t) = Ψ(0) exp(−iEt/ℏ)</div>
+  <p>For an energy eigenstate, the phase evolves at angular frequency ω = E/ℏ, relative to the chosen energy reference. A characteristic one-radian phase timescale is:</p>
+  <div class="eq center">τ<sub>E</sub> = ℏ/E</div>
+  <p class="note">This is a characteristic phase scale for a specified positive energy, not automatically a lifetime, universal clock period, or directly observable absolute time. A constant shift of the Hamiltonian changes global phase without changing ordinary observables. The full 2π phase period is 2πℏ/E.</p>
+  <h3>What a clock readout can distinguish</h3>
+  <div class="eq center">P(+) = [1 + V cos(ΔEτ/ℏ − α)]/2</div>
+  <p>In a two-level Ramsey model, τ is elapsed proper time, ΔE is the transition energy gap, α is the readout phase, and V is fringe visibility. An overall shift of both energy levels cancels in the readout. With a single gap, times separated by 2πℏ/ΔE give identical readout distributions. A known timing range or an additional reference can resolve that ambiguity.</p>
+  <h3>Rest energy and Compton scales</h3>
+  <div class="eq center">E<sub>0</sub> = mc²</div>
+  <div class="eq center">τ<sub>C</sub> = ℏ/(mc²)       λ̄<sub>C</sub> = ℏ/(mc)</div>
+  <div class="eq center">τ<sub>C</sub> = λ̄<sub>C</sub>/c</div>
+  <p>These are established scales for a massive particle. Their relation is a useful connection between a length scale and a time scale, but it does not show that time and distance are identical or that a particle literally travels around its Compton wavelength.</p>
+  <h3>Action connects energy, momentum, distance, and time</h3>
+  <div class="eq center">S = ∫ (p · dx − H dt)</div>
+  <p>In Hamiltonian form, both p · dx and H dt have units of action (energy multiplied by time). This is a rigorous meeting point for spatial displacement and energy-time evolution. For a free massive relativistic particle, the action can also be written, with the usual sign convention, as:</p>
+  <div class="eq center">S = −mc² ∫ dτ</div>
+  <p>Here τ is proper time along the worldline. These established expressions are not a derivation of a new temporal substance, but they provide a principled starting point for the original distance–energy intuition.</p>
+  <h3>Higher derivatives: what the analogy does and does not say</h3>
+  <div class="eq center">v = dx/dt    a = d²x/dt²    j = d³x/dt³</div>
+  <p>The original “higher-order” idea referred to derivatives such as velocity and acceleration—not extra dimensions. We can investigate higher derivatives of dynamical quantities, phase, or action, but a derivative with respect to time presupposes a time parameter. Reversing that relationship requires a clearly defined operational clock or a relational model; it cannot be done by notation alone.</p>
+  <h3>Action derivatives and elapsed time</h3>
+  <p>In suitable autonomous Hamilton–Jacobi formulations, the derivative of the characteristic action with respect to energy is related to elapsed time (with endpoint and convention choices specified). This is established mechanics, not a new discovery. A research opportunity would have to identify a regime where higher-order action information leads to a new measurable prediction rather than merely restating known dynamics.</p>
+</section>
+
+<section id="research" class="anchor">
+  <div class="eyebrow">04 · Open research questions</div>
+  <h2>Questions that connect detection and temporal physics</h2>
+  <div class="grid">
+    <div class="card"><h3>01 · What could an inherited signal look like?</h3><p>Which physical observables could preserve information across extreme cosmic timescales or a universe-generating transition: initial conditions, correlations, spectra, topology, event timing, or relationships among constants?</p><p class="status hypothesis">Working contact hypothesis</p></div>
+    <div class="card"><h3>02 · Can Zipf reveal a candidate fingerprint?</h3><p>Do rank-frequency distributions or deviations from them reveal structure in physical data that is robust across datasets, analysis choices, and realistic null models? Can the residual pattern support repeatable decoding?</p><p class="status hypothesis">Statistical detection question</p></div>
+    <div class="card"><h3>03 · Can the pattern be recognized and decoded?</h3><p>Can a receiver identify a candidate signature, synchronize to it, reconstruct a payload, correct errors, and independently verify the result using Lighthouse and Boiled Peanuts principles?</p><p class="status hypothesis">Communications and information question</p></div>
+    <div class="card"><h3>04 · Is there a temporal fingerprint?</h3><p>Could information be encoded in event intervals, phase relationships, frequency ratios, clock correlations, or other temporal structures rather than in spatial patterns alone?</p><p class="status hypothesis">Temporal-structure hypothesis</p></div>
+    <div class="card"><h3>05 · What new physics of time is possible?</h3><p>Do quantum phase, proper time, action, energy, and geometry contain an unresolved relationship that yields predictions beyond established quantum mechanics and relativity?</p><p class="status hypothesis">Foundational physics question</p></div>
+    <div class="card"><h3>06 · What could preserve information?</h3><p>Could black-hole processes, cosmic boundary conditions, topology, or daughter-universe scenarios provide a physically consistent channel? What survives, and what would be observable?</p><p class="status hypothesis">Mechanism question</p></div>
+  </div>
+  <div class="callout warn"><strong>Zipf is a candidate detector, not a verdict.</strong> A Zipf-like distribution by itself does not establish a sender. Natural mixtures and other ordinary processes can produce heavy-tailed or rank-frequency patterns. The target is a reproducible residual fingerprint plus a decoding result that beats strong null models and survives blind replication.</div>
+  <h3>What the receiver actually observes</h3>
+  <p>Encode 0 as 01 and 1 as 10. Every message of the same length has identical one-symbol counts, yet an aligned noiseless receiver can recover each bit from the first symbol in its pair. Rank alone loses that information. Natural processes can also produce paired structure, so finding ordering is only a starting point for comparing hypotheses.</p>
+  <h3>Geometry can hide a matter imprint</h3>
+  <p>In a spatially flat expanding Einstein–scalar model with a homogeneous, free scalar, the scalar momentum per unit comoving volume is constant. Its proper-time derivative obeys the relation below, where a is the scale factor and C is the conserved momentum density in comoving coordinates.</p>
+  <div class="eq center">a³ dφ/dτ = C</div>
+  <p>Opposite values of C give the same energy density and, on the same expanding branch, the same scale factor. Geometry alone cannot distinguish the two preparations in this model. A receiver would need a physically defined reference that makes the scalar’s relative sign observable. Expansion suppresses the derivative as a<sup>−3</sup>, so persistence and readability are separate questions.</p>
+  <div class="callout warn"><strong>Scope of the calculation.</strong> This is established evolution on a connected spacetime. It does not construct a daughter universe or a mechanism for selecting its data. Local operations on shared entanglement, with no outcome sent, leave daughter-side outcome probabilities unchanged in the ordinary tensor-factor model.</div>
+  <h3>What would count as progress?</h3>
+  <ul>
+    <li>A preregistered statistical signature that is recovered in held-out physical data and is rare under realistic null ensembles.</li>
+    <li>A decoding procedure that reconstructs the same payload or invariant structure independently, with known error rates and no post-hoc tuning.</li>
+    <li>A temporal correlation or phase relationship that adds predictive information beyond standard models and survives instrument/systematic checks.</li>
+    <li>A mathematically consistent temporal model with a distinct quantitative prediction, a feasible test, and a clear falsification criterion.</li>
+    <li>A physically plausible transmission mechanism connecting the proposed encoding to an observable in our universe.</li>
+  </ul>
+  <p class="small">A statistical anomaly, successful decoding of a deliberately designed test signal, and evidence of an external sender are three different levels of result. The program must state exactly which level has been achieved.</p>
+  <h3>Candidate carriers: where a message could live</h3>
+  <p>If a sender can only write into what the underlying theory leaves free, and the message must survive cosmic evolution, the search space shrinks to a short list. This table is a structured set of hypotheses. An entry is a place to look, not a claim that anything is there.</p>
+  <div style="overflow-x:auto">
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Research table"><table>
+    <tr><th>Carrier</th><th>Why it could survive</th><th>Existing data</th><th>What a theory of time would settle</th><th>Main null / confound</th></tr>
+    <tr>
+      <td><strong>Dimensionless constants</strong><br><span class="small">couplings, mass ratios</span></td>
+      <td>Unit-free values can provide shared references. Their interpretation still requires an observable and decoding convention.</td>
+      <td>Laboratory measurements and astrophysical limits on variation over cosmic time.</td>
+      <td>Whether accessible values can vary with a physically selectable preparation. Derived quantities can distinguish choices if they depend on writable inputs.</td>
+      <td>Numerology. The look-elsewhere effect is enormous unless encodings are preregistered. Capacity is limited by measurement precision.</td>
+    </tr>
+    <tr>
+      <td><strong>Primordial fluctuation spectrum</strong><br><span class="small">CMB, large-scale structure</span></td>
+      <td>Primordial statistics can leave observable traces after transfer through cosmic evolution. Formation and survival are model dependent.</td>
+      <td>Full-sky CMB maps and large-scale structure surveys.</td>
+      <td>What sets the initial conditions, and whether the spectrum is free or constrained.</td>
+      <td>Good null: a Gaussian random field has well-defined statistics. Capacity is bounded by cosmic variance, since there is one sky, and by foregrounds.</td>
+    </tr>
+    <tr>
+      <td><strong>Global topology</strong><br><span class="small">shape of space</span></td>
+      <td>Spatial topology is fixed in the standard globally hyperbolic evolution being assumed here. Its inference can be limited by the observable horizon.</td>
+      <td>Searches for repeated patterns in the CMB. Limited coverage so far.</td>
+      <td>How global topology relates to temporal structure.</td>
+      <td>Low capacity. A nontrivial topology may be natural, not encoded.</td>
+    </tr>
+    <tr>
+      <td><strong>Ratios of natural timescales</strong><br><span class="small">address and clock role</span></td>
+      <td>Unit-free time anchors. The most direct overlap between the message question and the time question.</td>
+      <td>Derived from known values, so no new data is required to begin.</td>
+      <td>Directly the TIME side: which timescale ratios a time theory singles out.</td>
+      <td>Dirac-style large-number coincidences are often explained by other means. Treat matches as a hypothesis to test, not a finding.</td>
+    </tr>
+    <tr>
+      <td><strong>Event-timing structure</strong><br><span class="small">intervals, phase, clock correlations</span></td>
+      <td>Weak. Event streams evolve and carry astrophysical structure, so survival depends on the evolution and the accessible readout.</td>
+      <td>Pulsar timing, transient arrival times, precision clock comparisons.</td>
+      <td>The temporal-fingerprint question itself.</td>
+      <td>Astrophysical processes and instrumental systematics dominate unless carefully modeled.</td>
+    </tr>
+  </table></div>
+  </div>
+  <p class="small"><strong>Screening rule.</strong> Before searching a carrier, estimate its information capacity from measurement precision, cosmic variance and available data. For independent real additive Gaussian channels with allocated signal powers Pᵢ and noise variances σᵢ², the Shannon capacity under those allocations is C = ½ Σᵢ log₂(1 + Pᵢ/σᵢ²) bits per vector use. A cosmological observation is not automatically a channel of this form. Correlations, inaccessible modes and the absence of a specified write mechanism must be accounted for. A carrier that cannot hold a decodable payload is not worth searching. Then rank carriers by survival strength, capacity, available data and the quality of the null model. Boundary and crossing mechanisms, such as black holes or a cosmological bounce, are routes by which information might reach a carrier, not carriers themselves; claims about them remain contested and need their own audit.</p>
+</section>
+
+<section id="tests" class="anchor">
+  <div class="eyebrow">05 · Detection and experimental program</div>
+  <h2>From statistical fingerprint to synchronized decoding</h2>
+  <p class="small"><strong>Current scope:</strong> The work packages below describe eventual validation routes. The active program is theoretical.</p>
+  <p class="lead">The first practical branch is to build and validate the detection architecture that the contact hypothesis requires. In parallel, TIME investigates whether temporal physics offers a deeper explanation or a second way to find the same information.</p>
+  <h3>Work package 0 · Zipf and information-fingerprint analysis</h3>
+  <p>Build a reproducible analysis pipeline that searches a defined physical dataset for rank-frequency structure and information-bearing residuals. Begin with synthetic data and well-characterized public datasets before interpreting any astronomical anomaly as a candidate contact signal.</p>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Research table"><table>
+    <tr><th>Element</th><th>Research specification</th></tr>
+    <tr><td>Candidate data</td><td>Preselected physical observations such as event counts, spectral features, timing intervals, or spatial/cosmological structures. Define each observable and selection rule before analysis.</td></tr>
+    <tr><td>Zipf analysis</td><td>Estimate rank-frequency behavior, compare power-law and non-power-law alternatives, quantify uncertainty, and test sensitivity to binning, thresholds, sample size, and ranking choices.</td></tr>
+    <tr><td>Residual structure</td><td>Test whether deviations from fitted distributions contain repeatable correlations, compressible structure, or a decodable pattern beyond what the fitted model predicts.</td></tr>
+    <tr><td>Null models</td><td>Use physically motivated simulations, shuffled and phase-randomized controls where appropriate, mixtures of ordinary processes, selection/instrument models, and held-out synthetic controls.</td></tr>
+    <tr><td>Validation</td><td>Preregister statistics and thresholds; correct for the number of datasets, scales, and transformations searched; reserve blind data; reproduce the result with an independent pipeline.</td></tr>
+    <tr><td>Falsification</td><td>The signature is reproduced by ordinary nulls, disappears under blind validation, depends on post-hoc choices, or cannot support stable decoding.</td></tr>
+    <tr><td>First deliverable</td><td>Open analysis code, data provenance, simulated signal and null ensembles, a statistical report, and a clear detection/no-detection decision.</td></tr>
+  </table></div>
+  <div class="callout warn"><strong>Interpretation boundary.</strong> Zipf-like behavior or an unusual residual is not proof of communication. A stronger result would require a stable fingerprint, a successful independent decoding procedure, and evidence that the result is not explained by ordinary physical processes or analysis artifacts.</div>
+  <h3>Work package 1 · Lighthouse recognition and synchronization</h3>
+  <p>Use a known, deliberately designed signal to validate the receiver architecture. This tests whether a candidate pattern can be acquired and synchronized under realistic uncertainty before attempting to recognize any naturally occurring pattern.</p>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Research table"><table>
+    <tr><th>Element</th><th>Benchmark design</th></tr>
+    <tr><td>Signal families</td><td>Periodic pulses, candidate prime-spaced gaps, and established synchronization or pseudorandom sequences as controls.</td></tr>
+    <tr><td>Receiver conditions</td><td>Unknown start time, clock offset and drift, timing jitter, missing pulses, background noise, and multiple candidate signals.</td></tr>
+    <tr><td>Observables</td><td>Detection probability, false-alarm rate, timing error, acquisition time, and robustness as signal-to-noise ratio changes.</td></tr>
+    <tr><td>Baseline</td><td>Matched filtering or normalized correlation against established sequences, with equal signal energy and equal search conditions.</td></tr>
+    <tr><td>Jupiter / Io reference</td><td>Optional ephemeris-key experiment: encode a known epoch and test independent reconstruction within a preregistered tolerance. It is a shared reference, not assumed to be a universal clock.</td></tr>
+    <tr><td>Falsification</td><td>The proposed beacon offers no advantage over standard sequences, or the apparent advantage disappears under fair controls and multiple-testing correction.</td></tr>
+  </table></div>
+  <h3>Work package 2 · Boiled Peanuts decoding and verification</h3>
+  <p>Use the courier/beacon/address architecture to test the complete message path: framing, synchronization, payload recovery, error correction, checksum verification, and independent reconstruction. Compare proposed codes and beacon structures with established communications methods. Document the exact payload length, symbol alphabet, code rate, channel assumptions, and decoder behavior.</p>
+  <p>The engineering demonstration should establish that the architecture works when the message is deliberately encoded. A separate scientific challenge is whether any naturally occurring physical data contains a compatible, independently recoverable structure.</p>
+  <h3>Work package 3 · Temporal signatures and quantum clocks</h3>
+  <p>Investigate whether information-bearing patterns may appear in event intervals, phase evolution, clock correlations, or relationships between energy and proper time. Begin with established quantum phase and relativistic clock theory; look for a specific observable that adds predictive content beyond current models.</p>
+  <div class="callout good"><strong>Concrete starting point.</strong> Sorci, Foo, Pikovski, Sanner, and Leibfried's 2026 Physical Review Letters paper develops a theoretical proposal for quantum signatures of proper time in trapped-ion optical clocks. It is a nearby published research direction, not an already confirmed experimental discovery. Reproduce its predictions before claiming an extension.</div>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Research table"><table>
+    <tr><th>Element</th><th>Research specification</th></tr>
+    <tr><td>System</td><td>Trapped-ion optical clock with controlled motional states; begin with published parameters and accessible regimes.</td></tr>
+    <tr><td>Observable</td><td>Clock transition phase, coherence/visibility, and correlations between internal clock state and motional state.</td></tr>
+    <tr><td>Baseline</td><td>Standard relativistic time-dilation and quantum-clock Hamiltonian predictions, including known Doppler, trap, motional, and environmental corrections.</td></tr>
+    <tr><td>Research question</td><td>Can a fully quantum treatment of clock proper-time evolution be distinguished from an effective description using a classical proper-time parameter?</td></tr>
+    <tr><td>Falsification</td><td>No resolvable difference at achievable precision, or full agreement with the baseline after systematic effects and uncertainties are included.</td></tr>
+  </table></div>
+  <h3>How the work packages connect</h3>
+  <p>Zipf searches for a candidate statistical fingerprint. Lighthouse tests recognition and temporal acquisition. Boiled Peanuts tests decoding and message verification. The quantum-clock and temporal-structure program asks whether time itself supplies a deeper physical organizing principle. Success in one package does not automatically validate the others; a shared mechanism must be derived and tested.</p>
+</section>
+
+<section id="register" class="anchor">
+  <div class="eyebrow">06 · Technical appendix</div>
+  <h2>Equation and claim register</h2>
+  <p>“Established” means valid within stated assumptions. “Candidate” means a question for investigation, not an accepted law. “Retired” means the original interpretation is not supported.</p>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Research table"><table>
+    <tr><th>ID</th><th>Expression</th><th>Meaning / assumptions</th><th>Status</th></tr>
+    <tr><td>T-01</td><td>E₀ = mc²</td><td>Rest energy in special relativity.</td><td class="status established">Established</td></tr>
+    <tr><td>T-02</td><td>Ψ(t)=Ψ(0)e<sup>−iEt/ℏ</sup></td><td>Evolution of an energy eigenstate.</td><td class="status established">Established</td></tr>
+    <tr><td>T-03</td><td>ω = E/ℏ</td><td>Angular phase rate for a specified energy reference.</td><td class="status established">Established</td></tr>
+    <tr><td>T-04</td><td>τ<sub>E</sub>=ℏ/E</td><td>One-radian characteristic phase timescale; interpretation depends on specified E.</td><td class="status established">Established definition</td></tr>
+    <tr><td>T-05</td><td>τ<sub>C</sub>=ℏ/(mc²)</td><td>Reduced Compton time for a massive particle.</td><td class="status established">Established</td></tr>
+    <tr><td>T-06</td><td>λ̄<sub>C</sub>=ℏ/(mc)</td><td>Reduced Compton wavelength.</td><td class="status established">Established</td></tr>
+    <tr><td>T-07</td><td>τ<sub>C</sub>=λ̄<sub>C</sub>/c</td><td>Exact relation between the reduced Compton scales.</td><td class="status established">Established</td></tr>
+    <tr><td>T-08</td><td>S=∫(p·dx−Hdt)</td><td>Hamiltonian action; each integrand term has units of action.</td><td class="status established">Established</td></tr>
+    <tr><td>T-09</td><td>S=−mc²∫dτ</td><td>Free massive relativistic particle action, with stated sign convention.</td><td class="status established">Established</td></tr>
+    <tr><td>T-10</td><td>Δ(∂W/∂E) = elapsed time</td><td>Hamilton–Jacobi characteristic function along a branch in suitable autonomous systems, with other separation constants held fixed.</td><td class="status established">Established result</td></tr>
+    <tr><td>T-11</td><td>T=E/c³</td><td>Dimensions kg·s/m, not seconds.</td><td class="status retired">Retired</td></tr>
+    <tr><td>T-12</td><td>t=m/c</td><td>Dimensions kg·s/m, not seconds.</td><td class="status retired">Retired</td></tr>
+    <tr><td>T-13</td><td>ℏ/E = E/c³</td><td>Dimensionally inconsistent equality; any energy bridge derived from it is invalid.</td><td class="status retired">Retired</td></tr>
+    <tr><td>T-14</td><td>Time has wave-particle duality</td><td>Broad analogy only; requires operational definitions and a distinct test.</td><td class="status hypothesis">Unproven question</td></tr>
+    <tr><td>T-15</td><td>Time emerges from a common distance–energy structure</td><td>Historical motivating hypothesis; no derivation established.</td><td class="status hypothesis">Open hypothesis</td></tr>
+    <tr><td>I-01</td><td>Inherited-information / contact hypothesis</td><td>Working premise that information from an older civilization or earlier cosmic lineage could be encoded in observable physical structure; mechanism and evidence unknown.</td><td class="status hypothesis">Working hypothesis</td></tr>
+    <tr><td>I-02</td><td>Zipf or rank-frequency fingerprint</td><td>Candidate statistical search method. A rank-frequency fit alone does not establish a sender; residual structure and blind decoding tests are required.</td><td class="status hypothesis">Candidate method</td></tr>
+    <tr><td>I-03</td><td>Lighthouse + Boiled Peanuts architecture</td><td>Designed recognition, synchronization, framing, error-correction, and verification workflow. Engineering demonstration is distinct from finding a naturally occurring cosmic message.</td><td class="status hypothesis">Testable method</td></tr>
+    <tr><td>I-04</td><td>Temporal information fingerprint</td><td>Possibility that inherited information is encoded in event timing, phase relationships, or clock correlations; no specific physical signature established.</td><td class="status hypothesis">Open hypothesis</td></tr>
+  </table></div>
+  <h3>Dimensional audit of the retired expression</h3>
+  <div class="eq">[E/c³] = [m/c] = kg·s/m ≠ s</div>
+  <p>The algebraic identity E/c³ = m/c follows from E = mc². It does not make either side a time. The former proposed “333 TeV bridge” obtained by rearranging ℏ/E = E/c³ is also retired because the equality is dimensionally invalid; the number is not established as a physical energy scale by that derivation.</p>
+</section>
+
+<section id="archive" class="anchor">
+  <div class="eyebrow">07 · Historical record</div>
+  <h2>Preserved hypotheses and negative results</h2>
+  <p>The following items are retained to document the project's development. Their inclusion is not endorsement.</p>
+  <details><summary>Original UTEG temporal potential Φ</summary><p>The historical definition Φ = E/(ρ₀c³), its spatial derivatives, and proposed wave equation lacked a sufficiently specified physical field, transformation law, action, source, and boundary conditions. They remain archived as unverified proposals.</p></details>
+  <details><summary>Original field Lagrangian and modified Einstein equations</summary><p>The proposed temporal-field Lagrangian and stress-energy contributions were not derived from a fully defined, dimensionally consistent model. They are not active equations.</p></details>
+  <details><summary>Original cosmological and dark-energy claims</summary><p>The proposed temporal explanation of dark energy, additional redshift effects, and singularity resolution lacked a validated derivation and observational fit. These are historical hypotheses, not predictions.</p></details>
+  <details><summary>Original nuclear τ-harmonic and universal decay scaling proposals</summary><p>The original project record reports that the proposed universal scaling across nuclear decay modes was not supported. The complete dataset, code, protocol, exclusions, uncertainties, and statistical analysis still require independent inspection before describing the result as independently reproduced.</p></details>
+  <details><summary>Original Noether interpretation</summary><p>If τ is defined as ℏ/E and E is constant, then dτ/dt = −ℏE⁻²(dE/dt) = 0 follows directly from the definition. This is not a new Noether charge. Noether's theorem requires a specified action and continuous symmetry.</p></details>
+  <details><summary>Wave–particle intuition about time</summary><p>The original discussion considered whether time might have wave-like and particle-like aspects. This is preserved as a motivating analogy. Quantum systems exhibit wave–particle duality; that fact does not establish that time itself is a wave or a particle. A research version must define what is oscillating, what is discrete, how it is measured, and what differs from existing quantum-clock theory.</p></details>
+  <details><summary>Connection to Illumina, anchors, and companion projects</summary><p>The creative and research branches grew in the context of the original temporal hypothesis. Their historical origin should remain visible. Symbolic, musical, and organizational meaning is distinct from scientific evidence; any physical connection must be demonstrated independently.</p></details>
+</section>
+
+<section id="illumina" class="anchor">
+  <div class="eyebrow">08 · Illumina cycle</div>
+  <h2>A live lunar rhythm for the research</h2>
+  <p class="lead">TIME follows alternating astronomical Full Moons. Each designated Full Moon launches a new Illumina cycle: 42 calendar days of active research, followed by a rest and integration interval that lasts until the next designated Full Moon.</p>
+  <div class="callout good"><strong>Calendar rules.</strong> The original Illumina 1 Full Moon on 5 November 2025 is the fixed anchor. Every second Full Moon after that is a launch. Days 1–42 are active; the remaining days before the next launch are rest days. The break is not forced to exactly 17 days.</div>
+  <div class="grid">
+    <div class="card">
+      <h3 id="currentCycleTitle">Current cycle</h3>
+      <div class="eq" id="currentCycleState">Calculating…</div>
+      <p id="currentCycleDates" class="small">Loading astronomical phase data.</p>
+      <div class="eq" id="cycleProgressText">—</div>
+      <div style="height:9px;background:#202b3d;border-radius:99px;overflow:hidden;margin:10px 0 4px">
+        <div id="cycleProgressBar" style="height:100%;width:0;background:linear-gradient(90deg,#9b8cff,#79d5c8);border-radius:99px;transition:width .3s"></div>
+      </div>
+      <p id="cycleProgressCaption" class="small">—</p>
+    </div>
+    <div class="card">
+      <h3>Next launch</h3>
+      <div class="eq" id="nextLaunchDate">—</div>
+      <p id="nextLaunchMeta" class="small">—</p>
+      <h3>Rest interval</h3>
+      <div class="eq" id="restDates">—</div>
+      <p id="restMeta" class="small">—</p>
+    </div>
+  </div>
+  <div class="callout" id="moonDataStatus" role="status" aria-live="polite">Calculating astronomical Full Moon instants locally…</div>
+  <div class="row" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+    <button id="refreshMoonData" type="button" style="background:#25213f;color:#e9edf5;border:1px solid #514a7c;border-radius:9px;padding:9px 13px;cursor:pointer;font:inherit">Recalculate calendar</button>
+    <span class="small" id="timezoneLabel">Detecting this device’s time zone…</span>
+  </div>
+  <h3>Upcoming Illumina launches</h3>
+  <div style="overflow-x:auto">
+    <table>
+      <thead><tr><th>Cycle</th><th>Full Moon launch · local instant</th><th>Day 42 ends</th><th>Rest interval</th><th>Next launch</th></tr></thead>
+      <tbody id="launchTableBody"><tr><td colspan="5">Calculating lunar phases…</td></tr></tbody>
+    </table>
+  </div>
+  <p class="small">Full Moon instants are calculated in the browser using the periodic corrections in Jean Meeus, <em>Astronomical Algorithms</em>, 2nd edition, Chapter 49. The calculation produces a dynamical-time (TT) Julian date; the page subtracts an estimated ΔT = TT − UT1 to obtain an approximate UTC instant, then displays that same instant in the visitor’s local time zone. UT1 is treated as UTC to within the sub-second range relevant to this calendar.</p>
+  <p class="small">No API, network request, external library, or cached lunar dataset is required. The embedded ΔT table uses annual IERS/USNO values through 2025 and a documented 0.15-second-per-year extrapolation beyond the table. Future ΔT is uncertain, so displayed future instants are astronomical estimates, not second-level guarantees. The Full Moon is a global geocentric event; only its displayed clock time and calendar date vary by time zone.</p>
+  <p class="small">References: <a href="https://maia.usno.navy.mil/products/deltaT" target="_blank" rel="noopener">USNO · ΔT data</a> · <a href="https://maia.usno.navy.mil/products/bulletin-a.htm" target="_blank" rel="noopener">IERS Bulletin A · Earth orientation</a> · <a href="https://github.com/soniakeys/meeus/blob/master/v3/moonphase/moonphase.go" target="_blank" rel="noopener">Meeus Chapter 49 reference implementation</a>.</p>
+  <h3>How each Illumina cycle is used</h3>
+  <ol>
+    <li><strong>Days 1–7 · Orientation:</strong> define the question, gather primary literature, and write down assumptions.</li>
+    <li><strong>Days 8–21 · Deep work:</strong> derive, compare, and challenge the mathematical structure.</li>
+    <li><strong>Days 22–35 · Testing:</strong> derive limiting cases and compare with established results.</li>
+    <li><strong>Days 36–42 · Synthesis:</strong> write the report, update the equation register, document failures, and decide what comes next.</li>
+    <li><strong>Rest interval · Integration:</strong> step away from active research; preserve notes and prepare the next cycle without forcing progress.</li>
+  </ol>
+</section>
+
+<section id="roadmap" class="anchor">
+  <div class="eyebrow">09 · Multi-cycle research program</div>
+  <h2>From contact hypothesis to a temporal test</h2>
+  <p class="lead">The program has two tracks: build a rigorous method for finding and decoding possible inherited information, and independently investigate whether time has a deeper physical structure. The tracks may converge, but neither is assumed to prove the other.</p>
+  <div class="callout"><strong>Governing question.</strong> If information from an older civilization or earlier cosmic lineage could reach us, what physical signature would it leave, how could we recognize and decode it, and could the same investigation reveal a new relationship involving time?</div>
+  <details open><summary>Stage 1 · Reconstruct the original hypothesis</summary><p><strong>Objective:</strong> document the initial intuition that time may emerge from a common structure involving distance and energy, and that higher-order derivatives may be relevant.</p><p><strong>Work:</strong> reconstruct the derivation of T=E/c³=m/c; identify each assumption and transformation; separate the original idea from later theoretical branches; preserve the dimensional failure.</p><p><strong>Deliverables:</strong> historical reconstruction, claim map, and corrected equation register.</p><p><strong>Advance gate:</strong> no ambiguity about what was originally proposed and which conclusions depended on it.</p><p class="small"><strong>Research prompt:</strong> “Reconstruct the original temporal hypothesis from the project record. Do not repair the original equation by guessing. Explain the intended relationship among distance, energy, time, and higher-order derivatives. Identify every mathematical step, hidden assumption, dimensional issue, and downstream claim. Separate historical motivation from established physics.”</p></details>
+  <details><summary>Stage 2 · Map established theories and prior work</summary><p><strong>Objective:</strong> identify what is already known about time in relativity, quantum mechanics, quantum clocks, relational time, thermodynamics, and quantum gravity.</p><p><strong>Work:</strong> prioritize primary papers and authoritative reviews; include Page–Wootters, thermal time, quantum-clock theory, action principles, and recent proper-time interferometry proposals.</p><p><strong>Deliverables:</strong> annotated literature map, terminology glossary, and explicit list of open problems.</p><p><strong>Advance gate:</strong> identify a specific question not already answered by an existing paper or experiment.</p><p class="small"><strong>Research prompt:</strong> “Prepare a rigorous literature review of operational and theoretical approaches to time. Compare standard clock time, proper time, quantum phase, relational time, thermal time, and emergent-time proposals. For each, identify assumptions, established results, unresolved issues, and experiments. Do not call a broad existing idea novel.”</p></details>
+  <details><summary>Stage 3 · Reproduce the mathematical foundations</summary><p><strong>Objective:</strong> independently derive quantum phase evolution, Compton scales, relativistic proper time, action principles, and the Hamilton–Jacobi relation between action and elapsed time.</p><p><strong>Deliverables:</strong> derivation notebook, units table, limiting-case checks, and reference equation set.</p><p><strong>Advance gate:</strong> reproduce standard results and understand their domains and operational meanings.</p><p class="small"><strong>Research prompt:</strong> “Derive the standard relations among energy, phase, action, spatial displacement, and proper time. State assumptions and conventions. Check units and invariance. Explain exactly what each formula measures and what it does not imply. Do not reinterpret established formulas as new physics.”</p></details>
+  <details><summary>Stage 4 · Formalize the inherited-information and contact hypothesis</summary><p><strong>Objective:</strong> state what is being assumed for research purposes and enumerate physically distinct ways information might be encoded into our observable universe.</p><p><strong>Work:</strong> distinguish deliberate communication from inherited initial conditions; consider temporal patterns, rank-frequency structure, correlations, spectra, topology, and boundary conditions. Do not assume a particular sender, mechanism, or cosmological scenario.</p><p><strong>Deliverables:</strong> hypothesis specification, candidate signal families, mechanism map, and a list of observations that would count against the premise.</p><p><strong>Advance gate:</strong> each candidate has an observable definition and a plausible path from encoding to detection.</p><p class="small"><strong>Research prompt:</strong> “Assume for hypothesis construction that contact or information inheritance is physically possible. Enumerate mechanisms by which an older civilization or earlier cosmic lineage could encode information into observable physical structure. Separate intentional messages from non-intentional inherited conditions. For each mechanism, identify what survives, what we could measure, and what would falsify it. Do not present the premise as established fact.”</p></details>
+  <details><summary>Stage 5 · Develop the Zipf-based fingerprint detector</summary><p><strong>Objective:</strong> determine whether Zipf and related rank-frequency statistics can identify candidate information-bearing structure in apparently random physical data.</p><p><strong>Work:</strong> compare power-law, lognormal, mixture, and physically motivated alternatives; test residual correlations and decoding; use synthetic signals, realistic null ensembles, preregistered analysis, and held-out data.</p><p><strong>Deliverables:</strong> reproducible statistical pipeline, null-model suite, blind-validation protocol, and decoder interface.</p><p><strong>Advance gate:</strong> a candidate fingerprint is stable under reasonable analysis choices, rare under strong nulls, and supports independent recovery of a predefined structure.</p><p class="small"><strong>Research prompt:</strong> “Design a rigorous Zipf-based detector for possible information embedded in physical data. Do not assume Zipf is universal or that a power law proves communication. Compare plausible distribution families, test residual information, control the look-elsewhere effect, use held-out data, and specify what successful decoding would mean.”</p></details>
+  <details><summary>Stage 6 · Validate the complete Lighthouse / Boiled Peanuts chain</summary><p><strong>Objective:</strong> demonstrate that a known encoded signal can be found, synchronized, decoded, error-corrected, and independently verified under realistic noise.</p><p><strong>Work:</strong> Lighthouse tests acquisition and synchronization; Boiled Peanuts tests framing, payload, checksum, error correction, and reconstruction. Compare against standard communications methods at equal energy and search complexity.</p><p><strong>Deliverables:</strong> end-to-end simulator, encoder/decoder, reproducible test vectors, error-rate report, and independent implementation test.</p><p><strong>Advance gate:</strong> an independent receiver recovers the predefined payload at the predicted error rate, or the design is revised based on the failure.</p><p class="small"><strong>Research prompt:</strong> “Implement the Lighthouse and Boiled Peanuts concepts as an end-to-end communication benchmark. Define the signal, synchronization, header, payload, checksum, error-correction code, channel noise, and decoder. Compare with established baselines. Verify that an independent implementation recovers exactly the same payload. Keep this engineering result separate from claims of cosmic contact.”</p></details>
+  <details><summary>Stage 7 · Reproduce the quantum proper-time clock proposal</summary><p><strong>Objective:</strong> independently reproduce the 2026 trapped-ion clock theory and determine the parameter regimes in which quantum corrections to proper-time dynamics could be observed.</p><p><strong>Work:</strong> reconstruct the Hamiltonian, identify motion–clock coupling, quantify predicted phase/coherence signatures, and list experimental systematics.</p><p><strong>Deliverables:</strong> reproducible calculation, parameter sweep, and feasibility memo.</p><p><strong>Advance gate:</strong> calculations agree with the source paper and the experimental requirements are realistically stated.</p><p class="small"><strong>Research prompt:</strong> “Independently reproduce Sorci et al., ‘Quantum Signatures of Proper Time in Optical Ion Clocks’ (Physical Review Letters 136, 163602, 2026). Derive the Hamiltonian and predicted observables. Reproduce figures or numerical claims where possible. Separate the paper's predictions from experimental observations. Identify parameter regimes, systematic errors, and any unaddressed testable extension.”</p></details>
+  <details><summary>Stage 8 · Investigate wave-like phase and discrete clock events</summary><p><strong>Objective:</strong> turn the wave–particle intuition into precise operational questions without assuming time itself is a quantum particle.</p><p><strong>Work:</strong> define phase evolution, clock transitions, measurement events, coherence, interference, and the role of the clock as a quantum system. Compare with established quantum clock models.</p><p><strong>Deliverables:</strong> operational definitions and candidate observables.</p><p><strong>Advance gate:</strong> the hypothesis says exactly what is measured and differs from standard quantum theory.</p><p class="small"><strong>Research prompt:</strong> “Analyze whether the phrase ‘wave-like and particle-like time’ can be converted into an operationally precise hypothesis. Distinguish time as a parameter, a clock observable, phase evolution, discrete transitions, and measurement events. Map all prior work. Propose a test only if it yields a prediction not already contained in standard quantum-clock theory.”</p></details>
+  <details><summary>Stage 9 · Investigate action, energy, and spatial geometry</summary><p><strong>Objective:</strong> determine whether action-based relationships or higher-order derivatives yield new temporal observables.</p><p><strong>Work:</strong> study S=∫(p·dx−Hdt), the relativistic particle action, Hamilton–Jacobi theory, and derivatives with respect to energy. Check endpoint conventions, gauge/reference dependence, and whether any result is a reparameterization only.</p><p><strong>Deliverables:</strong> derivation report and list of nonredundant candidate observables.</p><p><strong>Advance gate:</strong> any candidate adds information or predictive power beyond the established formalism.</p><p class="small"><strong>Research prompt:</strong> “Investigate action as a bridge among energy, momentum, spatial displacement, and time. Derive the relevant Hamilton–Jacobi relations and their assumptions. Explore higher derivatives only where mathematically justified. Compare each result with existing mechanics and reject mere changes of variables.”</p></details>
+  <details><summary>Stage 10 · Identify a genuine research gap</summary><p><strong>Objective:</strong> choose one narrow question from either the inherited-information detection track or the temporal-physics track where the literature review shows an unresolved issue and an observable is accessible.</p><p><strong>Work:</strong> compare competing models, identify null hypotheses, assess data and apparatus, estimate effect sizes, and consult relevant specialists or published experimental constraints.</p><p><strong>Deliverables:</strong> research-gap memo and ranked candidate experiments.</p><p><strong>Advance gate:</strong> novelty is documented and the test can distinguish at least two predictions.</p><p class="small"><strong>Research prompt:</strong> “Act as a skeptical research reviewer. Find a narrowly defined unresolved question in either inherited-information detection (Zipf statistics, decoding, cosmological signatures) or temporal physics (quantum phase, proper time, action, and geometry). Search primary literature. Show what has already been done. Define the standard-model prediction, alternative prediction, observable, feasibility, and exact novelty claim. If no gap survives, recommend stopping.”</p></details>
+  <details><summary>Stage 11 · Derive predictions and design the test</summary><p><strong>Objective:</strong> produce a quantitative prediction and an experiment or existing-data analysis that could falsify it.</p><p><strong>Work:</strong> specify observables, parameters, calibration, systematics, sample selection, statistical model, uncertainty budget, preregistration, and exclusion criteria.</p><p><strong>Deliverables:</strong> prediction memo, reproducible code, test protocol, and go/no-go decision.</p><p><strong>Advance gate:</strong> a predicted difference is larger than or meaningfully comparable to achievable uncertainty and robust against confounds.</p><p class="small"><strong>Research prompt:</strong> “Develop a falsifiable test for the selected hypothesis. Derive quantitative predictions under standard physics and the candidate model. Specify the observable, instrument, required precision, systematic effects, sample size or data volume, statistical test, null hypothesis, and preregistered rejection criterion. Do not proceed if the models are observationally indistinguishable.”</p></details>
+  <details><summary>Stage 12 · Independent review and publication package</summary><p><strong>Objective:</strong> prepare a reproducible account that invites criticism.</p><p><strong>Deliverables:</strong> manuscript, derivations, code, data provenance, negative results, limitations, and external-review record.</p><p><strong>Advance gate:</strong> claims are proportional to evidence and another researcher can reproduce the work.</p><p class="small"><strong>Research prompt:</strong> “Write an independent-review-ready report. Clearly distinguish established physics, prior literature, original hypotheses, derived results, predictions, and observations. Include reproducibility materials and negative results. Remove unsupported claims and promotional language.”</p></details>
+  <p class="small">The stages above describe the long-term program. The <a href="#next-steps">current priorities</a> are theoretical.</p>
+  <h3>Standing instruction for every research session</h3>
+  <div class="eq">Try to falsify the hypothesis before trying to extend it.</div>
+  <ul><li>Never introduce an equation without defining every symbol, checking units, and deriving it.</li><li>Compare every proposal with the strongest relevant established model and a realistic null model.</li><li>Distinguish theoretical predictions from experimental observations.</li><li>Preserve negative results and document uncertainty.</li><li>End every stage with an explicit advance / revise / stop decision.</li></ul>
+</section>
+
+<section id="network" class="anchor">
+  <div class="eyebrow">10 · Research network and provenance</div>
+  <h2>Pages contributing to the research program</h2>
+  <p>The active research connections are organized by function in the detection and temporal-physics program. This is a working architecture, not a claim that the pages already demonstrate one common physical mechanism.</p>
+  <h3>Contact and information-detection architecture</h3>
+  <div class="grid">
+    <div class="card"><h3>Contact</h3><p><a href="https://contact.plnt.earth">contact.plnt.earth</a><br><span class="small">Working inherited-information hypothesis, cross-scale patterns, and candidate statistical fingerprints. Predictions require operational definitions and independent tests.</span></p></div>
+    <div class="card"><h3>Lighthouse</h3><p><a href="https://lighthouse.plnt.earth">lighthouse.plnt.earth</a><br><span class="small">Beacon recognition, signal acquisition, temporal synchronization, and receiver testing.</span></p></div>
+    <div class="card"><h3>Boiled Peanuts</h3><p><a href="https://boiledpeanuts.plnt.earth">boiledpeanuts.plnt.earth</a><br><span class="small">Message framing, astronomical addressing, checksums, error correction, decoding, and independent reconstruction.</span></p></div>
+  </div>
+  <h3>Foundational physical context</h3>
+  <div class="grid">
+    <div class="card"><h3>TIME</h3><p>Temporal evolution, quantum phase, proper time, action, energy, and the search for a mathematically consistent extension of established physics.</p></div>
+    <div class="card"><h3>Heat Death</h3><p><a href="https://heatdeath.plnt.earth">heatdeath.plnt.earth</a><br><span class="small">Long-term persistence, entropy, free-energy gradients, and the physical limits of observers and information processing.</span></p></div>
+    <div class="card"><h3>Manifold Dynamics</h3><p><a href="https://manifolddynamics.plnt.earth">manifolddynamics.plnt.earth</a><br><span class="small">Potential mathematical support for geometry and topology; specific claims require a separate audit before use.</span></p></div>
+    <div class="card"><h3>Dark Energy</h3><p><a href="https://darkenergy.plnt.earth">darkenergy.plnt.earth</a><br><span class="small">Cosmological context for expansion and possible cosmic boundary scenarios; no inherited-information mechanism is established.</span></p></div>
+  </div>
+  <h3>Historical and supporting branches</h3>
+  <div class="grid">
+    <div class="card"><h3>Intelligence</h3><p><a href="https://intelligence.plnt.earth">intelligence.plnt.earth</a><br><span class="small">Historical investigation of temporal ideas in cognition and biological dynamics.</span></p></div>
+    <div class="card"><h3>Zeta</h3><p><a href="https://zeta.plnt.earth">zeta.plnt.earth</a><br><span class="small">Mathematical and nuclear-decay research history, including the reported negative scaling result.</span></p></div>
+    <div class="card"><h3>Illumina and Field Lab</h3><p><a href="https://illumina.plnt.earth">illumina.plnt.earth</a> · <a href="https://fieldlab.plnt.earth">fieldlab.plnt.earth</a><br><span class="small">Research cadence, coordination, protocols, and project notes.</span></p></div>
+    <div class="card"><h3>Anchors, Elevator, and Froot</h3><p><a href="https://plnt.earth">plnt.earth</a><br><span class="small">Preserved as part of the original project's creative and historical development, not as current experimental evidence.</span></p></div>
+    <div class="card"><h3>GitHub</h3><p><a href="https://github.com/tcarrw">github.com/tcarrw</a><br><span class="small">Project source and development record.</span></p></div>
+  </div>
+</section>
+
+<section id="references" class="anchor">
+  <div class="eyebrow">11 · Selected literature</div>
+  <h2>References and starting points</h2>
+  <p>These references establish relevant prior art and current research context. They do not validate the original UTEG equation or the broader hypotheses archived here.</p>
+  <ol>
+    <li>Page, D. N. and Wootters, W. K. (1983). “Evolution without evolution: Dynamics described by stationary observables.” <em>Physical Review D</em>, 27, 2885. <a href="https://doi.org/10.1103/PhysRevD.27.2885" target="_blank" rel="noopener">DOI</a>.</li>
+    <li>Connes, A. and Rovelli, C. (1994). “Von Neumann Algebra Automorphisms and Time-Thermodynamics Relation in General Covariant Quantum Theories.” <em>Classical and Quantum Gravity</em>, 11, 2899. <a href="https://arxiv.org/abs/gr-qc/9406019" target="_blank" rel="noopener">arXiv</a>.</li>
+    <li>Rovelli, C. (1991). “Time in quantum gravity: An hypothesis.” <em>Physical Review D</em>, 43, 442. <a href="https://doi.org/10.1103/PhysRevD.43.442" target="_blank" rel="noopener">DOI</a>.</li>
+    <li>Mendes, L. R. S. and Soares-Pinto, D. O. (2019). “Time as a consequence of internal coherence.” <em>Proceedings of the Royal Society A</em>. <a href="https://doi.org/10.1098/rspa.2019.0470" target="_blank" rel="noopener">DOI</a>.</li>
+    <li>Altaie, B. M. B., Hodgson, D. H. and Beige, A. (2022). “Time and Quantum Clocks: A Review of Recent Developments.” <em>Frontiers in Physics</em>, 10. <a href="https://doi.org/10.3389/fphy.2022.897305" target="_blank" rel="noopener">DOI</a>.</li>
+    <li>Sorci, G., Foo, J., Pikovski, I., Sanner, C. and Leibfried, D. (2026). “Quantum Signatures of Proper Time in Optical Ion Clocks.” <em>Physical Review Letters</em>, 136, 163602. <a href="https://doi.org/10.1103/qhj9-pc2b" target="_blank" rel="noopener">DOI</a>. Published 20 April 2026; theoretical proposal identifying trapped-ion clock regimes where quantum proper-time effects may be probed.</li>
+    <li>Mandelstam, L. and Tamm, I. (1945). “The Uncertainty Relation Between Energy and Time in Non-Relativistic Quantum Mechanics.” <em>Journal of Physics (USSR)</em>, 9, 249–254.</li>
+    <li>Einstein, A. (1916). “Die Grundlage der allgemeinen Relativitätstheorie.” <em>Annalen der Physik</em>, 354, 769–822.</li>
+    <li>Compton, A. H. (1923). “A Quantum Theory of the Scattering of X-rays by Light Elements.” <em>Physical Review</em>, 21, 483–502.</li>
+  </ol>
+</section>
+
+<section id="contact" class="anchor">
+  <div class="eyebrow">12 · Research integrity</div>
+  <h2>What this record promises</h2>
+  <div class="callout good"><strong>TIME does not claim a completed theory.</strong> It records an evolving research program. Established results are labeled as established; hypotheses remain hypotheses; retired equations remain visible; negative results are preserved; and new claims require derivations and tests.</div>
+  <p>Contact models are conditional. Empirical claims require comparison with ordinary physical explanations. Each research stage must leave a research report, an equation register, a list of unresolved questions, reproducible code/data where applicable, and an explicit advance / revise / stop decision.</p>
+  <p class="small">Historical versions should be archived rather than silently overwritten. This page is the current research direction, not a retroactive rewrite of how the project developed.</p>
+</section>
+</main>
+<footer class="wrap">
+  <p>TIME · Experimental Foundations of Time · plnt.earth</p>
+  <p>Version 10.0 · Offline Meeus Lunar Calendar</p>
+  <p>Historical hypotheses are preserved; scientific claims are evaluated by derivation, comparison, and test.</p>
+  <p><a href="https://earth.plnt.earth">Earth</a> · <a href="https://plnt.earth">plnt.earth</a></p>
+</footer>
+<script>
+(() => {
+  "use strict";
+
+  // Offline lunar-phase engine: Meeus, Astronomical Algorithms, 2nd ed., ch. 49.
+  // The calculation returns a Full Moon instant in TT; ΔT = TT - UT1 converts
+  // it to UT1. UT1 is approximated as UTC (difference < 0.9 s by UTC design).
+  const ANCHOR_UTC_DAY = "2025-11-05";
+  const ACTIVE_DAYS = 42;
+  const FIRST_YEAR = 2025;
+  const MAX_FUTURE_YEARS = 10;
+  const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC";
+  const $ = id => document.getElementById(id);
+  const dateParts = new Intl.DateTimeFormat("en-CA", {
+    timeZone, year: "numeric", month: "2-digit", day: "2-digit"
+  });
+  const dateLong = new Intl.DateTimeFormat(undefined, {
+    timeZone: "UTC", year: "numeric", month: "long", day: "numeric"
+  });
+  const dateShort = new Intl.DateTimeFormat(undefined, {
+    timeZone: "UTC", year: "numeric", month: "short", day: "numeric"
+  });
+  const dateTimeLong = new Intl.DateTimeFormat(undefined, {
+    timeZone, year: "numeric", month: "short", day: "numeric",
+    hour: "numeric", minute: "2-digit", second: "2-digit", timeZoneName: "short"
+  });
+
+  // Annual observed ΔT values (TT − UT1), seconds, 1972–2025.
+  // Values are annual reference points; interpolation is used between years.
+  // Beyond 2025, a modest +0.15 s/year extrapolation is used and is explicitly
+  // treated as an estimate, not a live Earth-orientation measurement.
+  const DELTA_T_FIRST_YEAR = 1972;
+  const DELTA_T = [
+    42.23,43.37,44.49,45.48,46.46,47.52,48.53,49.59,50.54,51.38,
+    52.17,52.96,53.79,54.34,54.87,55.32,55.82,56.30,56.86,57.57,
+    58.31,59.12,59.98,60.78,61.63,62.29,62.97,63.47,63.83,64.09,
+    64.30,64.47,64.57,64.69,64.85,65.15,65.46,65.78,66.07,66.32,
+    66.60,66.91,67.28,67.64,68.10,68.59,68.97,69.22,69.36,69.36,
+    69.18,69.04,69.18,69.30
+  ];
+
+  const rad = Math.PI / 180;
+  const sinD = degrees => Math.sin(degrees * rad);
+  const mod360 = x => ((x % 360) + 360) % 360;
+
+  function decimalYear(date) {
+    const start = Date.UTC(date.getUTCFullYear(), 0, 1);
+    const end = Date.UTC(date.getUTCFullYear() + 1, 0, 1);
+    return date.getUTCFullYear() + (date.getTime() - start) / (end - start);
+  }
+
+  function deltaTSeconds(yearValue) {
+    const lastYear = DELTA_T_FIRST_YEAR + DELTA_T.length - 1;
+    if (yearValue >= lastYear) {
+      return DELTA_T[DELTA_T.length - 1] + 0.15 * (yearValue - lastYear);
+    }
+    if (yearValue <= DELTA_T_FIRST_YEAR) return DELTA_T[0];
+    const index = yearValue - DELTA_T_FIRST_YEAR;
+    const lower = Math.floor(index);
+    const fraction = index - lower;
+    return DELTA_T[lower] * (1 - fraction) + DELTA_T[lower + 1] * fraction;
+  }
+
+  function fullMoonJDE(k) {
+    const T = k / 1236.85;
+    const T2 = T * T, T3 = T2 * T, T4 = T3 * T;
+    const E = 1 - 0.002516 * T - 0.0000074 * T2;
+    const M = mod360(2.5534 + 29.10535670*k - 0.0000014*T2 - 0.00000011*T3);
+    const Mp = mod360(201.5643 + 385.81693528*k + 0.0107582*T2 + 0.00001238*T3 - 0.000000058*T4);
+    const F = mod360(160.7108 + 390.67050284*k - 0.0016118*T2 - 0.00000227*T3 + 0.000000011*T4);
+    const Om = mod360(124.7746 - 1.56375588*k + 0.0020672*T2 + 0.00000215*T3);
+
+    const mean = 2451550.09766 + 29.530588861*k + 0.00015437*T2
+      - 0.000000150*T3 + 0.00000000073*T4;
+
+    let correction =
+      -0.40614*sinD(Mp) + 0.17302*E*sinD(M) + 0.01614*sinD(2*Mp) +
+       0.01043*sinD(2*F) + 0.00734*E*sinD(Mp-M) - 0.00515*E*sinD(Mp+M) +
+       0.00209*E*E*sinD(2*M) - 0.00111*sinD(Mp-2*F) - 0.00057*sinD(Mp+2*F) +
+       0.00056*E*sinD(2*Mp+M) - 0.00042*sinD(3*Mp) + 0.00042*E*sinD(M+2*F) +
+       0.00038*E*sinD(M-2*F) - 0.00024*E*sinD(2*Mp-M) - 0.00017*sinD(Om) -
+       0.00007*sinD(Mp+2*M) + 0.00004*sinD(2*Mp-2*F) + 0.00004*sinD(3*M) +
+       0.00003*sinD(Mp+M-2*F) + 0.00003*sinD(2*Mp+2*F) - 0.00003*sinD(Mp+M+2*F) +
+       0.00003*sinD(Mp-M+2*F) - 0.00002*sinD(Mp-M-2*F) - 0.00002*sinD(3*Mp+M) +
+       0.00002*sinD(4*Mp);
+
+    const A = [
+      299.77+0.107408*k-0.009173*T2, 251.88+0.016321*k,
+      251.83+26.651886*k, 349.42+36.412478*k, 84.66+18.206239*k,
+      141.74+53.303771*k, 207.14+2.453732*k, 154.84+7.306860*k,
+      34.52+27.261239*k, 207.19+0.121824*k, 291.34+1.844379*k,
+      161.72+24.198154*k, 239.56+25.513099*k, 331.55+3.592518*k
+    ];
+    const C = [0.000325,0.000165,0.000164,0.000126,0.000110,0.000062,0.000060,
+      0.000056,0.000047,0.000042,0.000040,0.000037,0.000035,0.000023];
+    for (let i = 0; i < A.length; i++) correction += C[i] * sinD(A[i]);
+    return mean + correction;
+  }
+
+  function jdToDate(jd) {
+    return new Date((jd - 2440587.5) * 86400000);
+  }
+
+  function calculateFullMoon(k) {
+    const jde = fullMoonJDE(k); // Terrestrial Time (TT)
+    const roughDate = jdToDate(jde);
+    const dt = deltaTSeconds(decimalYear(roughDate));
+    const utcDate = jdToDate(jde - dt / 86400);
+    return { k, instant: utcDate, iso: utcDate.toISOString(), deltaT: dt };
+  }
+
+  function generateFullMoons() {
+    const now = new Date();
+    const lastYear = Math.min(2100, Math.max(2035, now.getFullYear() + MAX_FUTURE_YEARS));
+    const startDecimalYear = FIRST_YEAR;
+    const endDecimalYear = lastYear + 1;
+    // Integer lunation count plus 0.5 denotes Full Moon in Meeus chapter 49.
+    let k = Math.floor((startDecimalYear - 2000) * 12.3685 - 0.5) + 0.5;
+    const endK = (endDecimalYear - 2000) * 12.3685 + 1;
+    const events = [];
+    for (; k <= endK; k += 1) {
+      const event = calculateFullMoon(k);
+      const y = event.instant.getUTCFullYear();
+      if (y >= FIRST_YEAR - 1 && y <= lastYear + 1) events.push(event);
+    }
+    return events.sort((a,b) => a.instant - b.instant);
+  }
+
+  function localKey(date) {
+    const parts = Object.fromEntries(dateParts.formatToParts(date)
+      .filter(p => p.type !== "literal").map(p => [p.type, p.value]));
+    return `${parts.year}-${parts.month}-${parts.day}`;
+  }
+  function keyToUTCDate(key) {
+    const [y,m,d] = key.split("-").map(Number);
+    return new Date(Date.UTC(y,m-1,d));
+  }
+  function addDays(key, n) {
+    const d = keyToUTCDate(key);
+    d.setUTCDate(d.getUTCDate()+n);
+    return d.toISOString().slice(0,10);
+  }
+  function dayDifference(a,b) {
+    return Math.round((keyToUTCDate(b)-keyToUTCDate(a))/86400000);
+  }
+  function prettyKey(key, style="long") {
+    return (style === "short" ? dateShort : dateLong).format(keyToUTCDate(key));
+  }
+
+  function buildLaunches(events) {
+    const anchorIndex = events.findIndex(e => e.iso.slice(0,10) === ANCHOR_UTC_DAY);
+    if (anchorIndex < 0) throw new Error("The calculated 5 November 2025 Full Moon anchor was not found.");
+    return events.slice(anchorIndex).filter((_,i) => i % 2 === 0).map((event,index) => ({
+      cycle: index + 1,
+      instant: event.instant,
+      localDate: localKey(event.instant),
+      deltaT: event.deltaT,
+      k: event.k
+    }));
+  }
+
+  function renderCalendar(events) {
+    const launches = buildLaunches(events);
+    const now = new Date();
+    const todayKey = localKey(now);
+    let currentIndex = -1;
+    for (let i=0; i<launches.length; i++) {
+      if (launches[i].instant <= now) currentIndex = i;
+      else break;
+    }
+    if (currentIndex < 0 || currentIndex + 1 >= launches.length) {
+      throw new Error("The local lunar calculation does not yet contain both the current and next Illumina launch.");
+    }
+
+    const current = launches[currentIndex];
+    const next = launches[currentIndex+1];
+    const launchKey = current.localDate;
+    const nextKey = next.localDate;
+    const dayNumber = dayDifference(launchKey,todayKey)+1;
+    const workEndKey = addDays(launchKey,ACTIVE_DAYS-1);
+    const restStartKey = addDays(workEndKey,1);
+    const restDays = Math.max(0,dayDifference(restStartKey,nextKey));
+    const restEndKey = addDays(nextKey,-1);
+    const isActive = dayNumber >= 1 && dayNumber <= ACTIVE_DAYS;
+    const isRest = dayNumber > ACTIVE_DAYS;
+    const activeProgress = Math.min(100,Math.max(0,dayNumber/ACTIVE_DAYS*100));
+    const restElapsed = isRest ? dayDifference(restStartKey,todayKey)+1 : 0;
+    const restProgress = restDays ? Math.min(100,Math.max(0,restElapsed/restDays*100)) : 0;
+    const progress = isActive ? activeProgress : (isRest ? restProgress : 0);
+    const status = isActive ? "Active research" : "Rest & integration";
+    const daysLeft = isActive ? ACTIVE_DAYS-dayNumber : dayDifference(todayKey,nextKey);
+
+    $("liveMeta").textContent = `Illumina ${current.cycle} · ${isActive ? `Day ${dayNumber} of 42` : `Rest period · ${Math.max(1,restElapsed)} of ${restDays} days`} · ${prettyKey(todayKey)}`;
+    $("currentCycleTitle").textContent = `Illumina ${current.cycle} · ${status}`;
+    $("currentCycleState").textContent = isActive
+      ? `Day ${dayNumber} / 42 · ${daysLeft} active ${daysLeft===1?"day":"days"} remaining`
+      : `Rest & integration · ${restElapsed} / ${restDays} days`;
+    $("currentCycleDates").textContent = `Launch: ${dateTimeLong.format(current.instant)} · Day 42: ${prettyKey(workEndKey)} · Next launch: ${dateTimeLong.format(next.instant)}`;
+    $("cycleProgressText").textContent = `${Math.round(progress)}% through the ${isActive?"active cycle":"rest interval"}`;
+    $("cycleProgressBar").style.width = `${progress}%`;
+    $("cycleProgressCaption").textContent = isActive
+      ? `${prettyKey(launchKey)} through ${prettyKey(workEndKey)} · active research`
+      : `${prettyKey(restStartKey)} through ${prettyKey(restEndKey)} · integration break`;
+
+    $("nextLaunchDate").textContent = `Illumina ${next.cycle} · ${dateTimeLong.format(next.instant)}`;
+    $("nextLaunchMeta").textContent = `Calculated Full Moon instant · ${dayDifference(todayKey,nextKey)} local calendar ${dayDifference(todayKey,nextKey)===1?"day":"days"} from today · ΔT estimate ${next.deltaT.toFixed(2)} s`;
+    $("restDates").textContent = restDays ? `${prettyKey(restStartKey)} – ${prettyKey(restEndKey)}` : "No rest days before next launch";
+    $("restMeta").textContent = `${restDays} calendar ${restDays===1?"day":"days"} between the 42-day work period and the next Full Moon launch.`;
+
+    const statusNode = $("moonDataStatus");
+    statusNode.className = "callout good";
+    statusNode.textContent = `Calculated locally · Meeus Chapter 49 · ${events.length} Full Moon instants · no API or network request · local time zone: ${timeZone}.`;
+
+    const upcoming = launches.slice(Math.max(0,currentIndex-1),currentIndex+9);
+    $("launchTableBody").innerHTML = upcoming.map(item => {
+      const idx = launches.findIndex(x => x.cycle===item.cycle);
+      const following = launches[idx+1];
+      if (!following) return "";
+      const end = addDays(item.localDate,ACTIVE_DAYS-1);
+      const restStart = addDays(end,1);
+      const restCount = Math.max(0,dayDifference(restStart,following.localDate));
+      const restEnd = addDays(following.localDate,-1);
+      const isCurrent = item.cycle===current.cycle;
+      return `<tr${isCurrent?' style="background:rgba(155,140,255,.08)"':''}>
+        <td>${isCurrent?"<strong>":""}Illumina ${item.cycle}${isCurrent?"</strong>":""}</td>
+        <td>${dateTimeLong.format(item.instant)}</td>
+        <td>${prettyKey(end,"short")}</td>
+        <td>${restCount} days<br><span class="small">${prettyKey(restStart,"short")} – ${prettyKey(restEnd,"short")}</span></td>
+        <td>${dateTimeLong.format(following.instant)}</td>
+      </tr>`;
+    }).join("");
+
+    $("timezoneLabel").textContent = `All event times shown in ${timeZone}. Illumina day numbers use local calendar dates.`;
+  }
+
+  function refresh() {
+    const button = $("refreshMoonData");
+    button.disabled = true;
+    $("moonDataStatus").className = "callout";
+    $("moonDataStatus").textContent = "Calculating Full Moon instants locally…";
+    try {
+      const events = generateFullMoons();
+      renderCalendar(events);
+    } catch (error) {
+      $("moonDataStatus").className = "callout bad";
+      $("moonDataStatus").textContent = `Lunar calculation error: ${error.message}`;
+      $("liveMeta").textContent = "Lunar calendar unavailable";
+    } finally {
+      button.disabled = false;
+    }
+  }
+
+  $("refreshMoonData").addEventListener("click",refresh);
+  refresh();
+
+  // Recalculate at local midnight so day numbers advance without a page reload.
+  function scheduleMidnightRefresh() {
+    const now = new Date();
+    const tomorrow = new Date(now.getFullYear(),now.getMonth(),now.getDate()+1);
+    setTimeout(() => { refresh(); scheduleMidnightRefresh(); },tomorrow-now+1000);
+  }
+  scheduleMidnightRefresh();
+})();
+</script>
+</body>
+</html>

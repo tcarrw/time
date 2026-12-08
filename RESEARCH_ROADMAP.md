@@ -12,6 +12,12 @@ Updated 2026-12-08. See the [parent–daughter theoretical baseline](research/20
 - [Historical development](research/HISTORICAL_MAP.md)
 - [Potential directions for new physics](research/NEW_PHYSICS_DIRECTIONS.md)
 
+## Mission 002
+
+The [Einstein–scalar calculation](research/2026-12-08-mission-002.md)
+separates matter information from geometric readout. The
+[TIME successor](code/index.html#next-steps) presents the current priorities.
+
 ## Active questions and next decisions
 Research is theoretical. Experimental work requires explicit authorization.
 
